@@ -1,0 +1,10 @@
+vclient
+vserver
+run_tests
+*.o
+*.d
+build/
+HTML/
+scripts/*.bin
+scripts/*.conf
+scripts/*.log
