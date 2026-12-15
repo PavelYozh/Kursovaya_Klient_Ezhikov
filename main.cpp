@@ -1,3 +1,28 @@
+/**
+ * @file main.cpp
+ * @brief Главная функция программы-клиента vclient
+ * @author Ежиков П.Д.
+ * @version 1.0
+ * @date 2026
+ * @warning Учебный пример. Курсовая работа по дисциплине «Технологии и методы программирования».
+ *
+ * @details Точка входа в программу. Создаёт экземпляр UserInterface,
+ *          передаёт ему управление и обрабатывает все возможные исключения:
+ *          - po::required_option / po::unknown_option / po::error — ошибки параметров (код 1);
+ *          - std::ios_base::failure — ошибки файлов (код 2);
+ *          - std::system_error — ошибки сети (код 3);
+ *          - std::invalid_argument — некорректные значения (код 1);
+ *          - std::logic_error / std::runtime_error — логические ошибки (код 4);
+ *          - std::exception — прочие исключения C++ (код 5);
+ *          - ... — исключения неизвестного типа (код 6).
+ *
+ *          Диагностические сообщения содержат имя функции, значения параметров
+ *          и тип ошибки (ТЗ 4.2.6).
+ */
+
+#include "interface.h"
+#include <iostream>
+#include <exception>
 #include "interface.h"
 #include <iostream>
 #include <exception>

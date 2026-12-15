@@ -8,3 +8,5 @@ HTML/
 scripts/*.bin
 scripts/*.conf
 scripts/*.log
+docs/
+Doxyfile.bak
