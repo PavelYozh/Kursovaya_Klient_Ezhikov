@@ -1,2 +1,40 @@
-Success: 28 tests passed.
-Test time: 0.01 seconds.
+[PASS] HelpTest::Test_1_1                            (0.2 мс)
+[PASS] HelpTest::Test_1_2                            (0.1 мс)
+[PASS] HelpTest::Test_1_3                            (0.0 мс)
+[PASS] HelpTest::Test_1_4                            (0.1 мс)
+[PASS] WorkParamsTest::Test_2_1                      (0.0 мс)
+[PASS] WorkParamsTest::Test_2_2                      (0.0 мс)
+[PASS] WorkParamsTest::Test_2_3                      (0.0 мс)
+[PASS] WorkParamsTest::Test_2_4                      (0.0 мс)
+[PASS] ExceptionTest::Test_3_1                       (0.0 мс)
+[PASS] ExceptionTest::Test_3_2                       (0.8 мс)
+[PASS] ExceptionTest::Test_3_3                       (0.1 мс)
+[PASS] ExceptionTest::Test_3_4                       (0.0 мс)
+[PASS] FileTests::NoFileTest                         (0.1 мс)
+[PASS] FileTests::EmptyFileTest                      (0.2 мс)
+[PASS] FileTests::ZeroVectorsTest                    (0.1 мс)
+[PASS] FileTests::EmptyVectorsTest                   (0.1 мс)
+[PASS] FileTests::DataVectorsTest                    (0.1 мс)
+[PASS] FileTests::BrokenStructureTest                (0.1 мс)
+[PASS] FileTests::DataWriterTest                     (0.1 мс)
+[PASS] FileTests::DataWriterNoFileTest               (0.0 мс)
+[PASS] AuthTests::LoadCredentialsTest                (0.1 мс)
+[PASS] AuthTests::NoAuthFileTest                     (0.0 мс)
+[PASS] AuthTests::SaltUniquenessTest                 (4.2 мс)
+[PASS] AuthTests::SaltLengthTest                     (0.1 мс)
+[PASS] AuthTests::SaltAlphabetTest                   (0.8 мс)
+[PASS] AuthTests::EtalonHashTest                     (1.7 мс)
+[PASS] AuthTests::FormMessageLengthTest              (0.2 мс)
+[PASS] AuthTests::NoCredentialsTest                  (0.0 мс)
+
+==========================================
+  ИТОГИ МОДУЛЬНОГО ТЕСТИРОВАНИЯ
+==========================================
+  Всего тестов:       28
+  Пройдено успешно:   28
+  Провалено:          0
+  Замечаний (ошибок): 0
+  Время выполнения:   0.010 сек
+==========================================
+  РЕЗУЛЬТАТ: ВСЕ ТЕСТЫ ПРОЙДЕНЫ
+==========================================
