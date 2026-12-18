@@ -4,6 +4,12 @@
 set -u
 cd "$(dirname "$0")/.."
 
+# Автосборка клиента, если бинарник отсутствует
+if [ ! -x ./vclient ]; then
+    echo "Сборка vclient..."
+    make || { echo "ОШИБКА: сборка не удалась"; exit 1; }
+fi
+
 LOG="test_functional.log"
 > "$LOG"
 
