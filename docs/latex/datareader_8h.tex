@@ -1,0 +1,69 @@
+\doxysection{Файл datareader.\+h}
+\hypertarget{datareader_8h}{}\label{datareader_8h}\index{datareader.h@{datareader.h}}
+
+
+Модуль чтения числовых векторов из двоичного файла  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+Граф включаемых заголовочных файлов для datareader.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{datareader_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{datareader_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classDataReader}{Data\+Reader}}
+\begin{DoxyCompactList}\small\item\em Класс для чтения числовых векторов из двоичного файла \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Определения типов}
+\begin{DoxyCompactItemize}
+\item 
+using \mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} = std\+::vector$<$ std\+::vector$<$ float $>$ $>$
+\begin{DoxyCompactList}\small\item\em Тип данных\+: набор числовых векторов \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Модуль чтения числовых векторов из двоичного файла 
+
+\begin{DoxyAuthor}{Автор}
+Ежиков П.\+Д. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+2026 
+\end{DoxyDate}
+\begin{DoxyWarning}{Предупреждения}
+Учебный пример
+\end{DoxyWarning}
+Формат файла (ТЗ 4.\+2.\+2)\+:
+\begin{DoxyItemize}
+\item uint32\+\_\+t N — число векторов (4 байта);
+\item далее N векторов, каждый\+: uint32\+\_\+t S (размер) + S значений float. Все числа в хостовом порядке байт. 
+\end{DoxyItemize}
+
+\doxysubsection{Типы}
+\Hypertarget{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}\label{datareader_8h_ac703359fb5d0a637fc805c8568402ac8} 
+\index{datareader.h@{datareader.h}!BinaryData@{BinaryData}}
+\index{BinaryData@{BinaryData}!datareader.h@{datareader.h}}
+\doxysubsubsection{\texorpdfstring{BinaryData}{BinaryData}}
+{\footnotesize\ttfamily using \mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} =  std\+::vector$<$std\+::vector$<$float$>$ $>$}
+
+
+
+Тип данных\+: набор числовых векторов 
+

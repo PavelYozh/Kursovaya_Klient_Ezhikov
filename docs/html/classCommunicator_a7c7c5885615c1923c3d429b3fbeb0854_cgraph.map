@@ -1,0 +1,5 @@
+<map id="Communicator::sendData" name="Communicator::sendData">
+<area shape="rect" id="Node000001" title="Низкоуровневая отправка" alt="" coords="5,5,193,31"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83" title="Гарантированная отправка size байт" alt="" coords="241,5,416,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,15,228,15,228,21,194,21"/>
+</map>

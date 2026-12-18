@@ -1,0 +1,43 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,192,60,217"/>
+<area shape="rect" id="Node000002" href="$classUserInterface.html#ac63b92a289862e414c968af0f9ec2c57" title="Получить строку справки" alt="" coords="108,143,321,168"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,192,107,177,138,169,140,174,109,182,61,197"/>
+<area shape="rect" id="Node000003" href="$classUserInterface.html#a22f7c8a86e554ec4abeb366828fc2a18" title="Разбор параметров командной строки" alt="" coords="123,192,306,217"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="60,202,110,202,110,207,60,207"/>
+<area shape="rect" id="Node000004" href="$classUserInterface.html#a6d8d6d6b6900823be51259efba78b400" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="145,241,284,267"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="61,211,109,226,144,235,143,241,107,231,59,216"/>
+<area shape="rect" id="Node000005" href="$classCommunicator.html#aa635c177ac60586e3a01ab565e185eea" title="Отправить MSG и получить ответ сервера" alt="" coords="375,44,583,69"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="284,246,303,238,320,227,334,209,340,192,343,154,345,116,352,97,367,79,372,75,376,79,371,83,357,100,350,117,348,155,346,193,338,212,323,231,305,243,285,251"/>
+<area shape="rect" id="Node000010" href="$classCommunicator.html#a509b79ed420df7fee5697038bdf936a1" title="Создать сокет, привязать свой адрес, установить соединение" alt="" coords="391,167,568,192"/>
+<area shape="poly" id="edge10_Node000004_Node000010" title=" " alt="" coords="279,239,320,226,344,214,368,201,393,193,395,198,370,206,347,218,322,231,281,244"/>
+<area shape="rect" id="Node000012" href="$classCommunicator.html#aa5279ffb7640a2564924e0f1a7e2cd15" title="Завершить соединение (close)" alt="" coords="381,216,577,241"/>
+<area shape="poly" id="edge13_Node000004_Node000012" title=" " alt="" coords="284,245,367,237,368,242,284,250"/>
+<area shape="rect" id="Node000013" href="$classAuthenticator.html#afa57d5b21c137f9cc39d60f4db3aba9c" title="Собрать MSG = LOGIN || SALT16 || HASH (без терминатора)" alt="" coords="376,265,583,291"/>
+<area shape="poly" id="edge14_Node000004_Node000013" title=" " alt="" coords="284,258,362,265,362,270,284,263"/>
+<area shape="rect" id="Node000016" href="$classAuthenticator.html#abf0bd433eacfb6824d4265bebdcf6190" title="Читать LOGIN:PASSWORD из файла (первая непустая строка)" alt="" coords="369,315,589,340"/>
+<area shape="poly" id="edge17_Node000004_Node000016" title=" " alt="" coords="253,264,370,301,403,309,402,314,369,306,251,269"/>
+<area shape="rect" id="Node000017" href="$classDataReader.html#a4ac7e5c704bef2f3d664f3c51f27f4c7" title="Читать все векторы из файла" alt="" coords="411,364,547,389"/>
+<area shape="poly" id="edge18_Node000004_Node000017" title=" " alt="" coords="233,265,291,307,330,330,370,350,398,360,397,365,368,355,327,335,288,311,230,269"/>
+<area shape="rect" id="Node000018" href="$classCommunicator.html#ae638304950a080fd9c50dfc032f3dd86" title="Передать векторы (шаги 6&#45;8 ТЗ) и собрать результаты (шаг 9)" alt="" coords="377,93,582,119"/>
+<area shape="poly" id="edge19_Node000004_Node000018" title=" " alt="" coords="283,244,303,237,320,227,331,215,337,204,343,179,349,153,356,140,368,128,375,123,378,127,371,132,360,143,354,155,348,180,342,206,335,218,323,231,305,242,285,249"/>
+<area shape="rect" id="Node000019" href="$classDataWriter.html#a7047c7a97a1e6c44e1e409ad83c52cc5" title="Записать результаты в файл" alt="" coords="412,413,547,439"/>
+<area shape="poly" id="edge22_Node000004_Node000019" title=" " alt="" coords="227,265,283,330,324,368,371,400,400,411,398,416,368,404,321,372,279,334,223,268"/>
+<area shape="rect" id="Node000006" href="$classCommunicator.html#aa5cff891d559578d964a63c9957005c5" title="Чтение ответа сервера (OK/ERR)" alt="" coords="643,5,839,31"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="566,41,641,30,642,35,566,47"/>
+<area shape="rect" id="Node000009" href="$classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83" title="Гарантированная отправка size байт" alt="" coords="654,55,829,80"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="584,58,641,61,640,66,583,64"/>
+<area shape="rect" id="Node000007" href="$classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="893,55,1104,80"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="809,28,919,49,918,55,808,33"/>
+<area shape="rect" id="Node000008" href="$classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="1152,55,1323,80"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="840,19,966,26,1104,39,1165,49,1164,55,1104,45,966,31,839,24"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1104,65,1138,65,1138,70,1104,70"/>
+<area shape="poly" id="edge11_Node000010_Node000010" title=" " alt="" coords="437,168,428,158,433,148,450,142,479,140,517,144,527,149,531,155,526,158,523,153,515,149,479,145,451,147,436,152,433,158,441,165"/>
+<area shape="rect" id="Node000011" href="$communicator_8cpp.html#aae2d9870f75348d2bad1d2b37acc9534" title="Контекст для диагностических сообщений" alt="" coords="720,167,763,192"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="568,177,706,177,706,182,568,182"/>
+<area shape="rect" id="Node000014" href="$classAuthenticator.html#ab31b9ec1a8c276950e7e773bab062867" title="Вычислить HASH = SHA256(salt || PASSWORD) в hex верхнего регистра" alt="" coords="637,241,845,267"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="583,266,623,262,624,267,583,271"/>
+<area shape="rect" id="Node000015" href="$classAuthenticator.html#aeb0de37f54c3fad7f3c5b5a6a3b09d91" title="Сформировать случайную соль SALT (64 бита) как 16 hex&#45;цифр" alt="" coords="641,291,842,316"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="583,285,627,290,627,295,583,291"/>
+<area shape="poly" id="edge20_Node000018_Node000008" title=" " alt="" coords="582,106,821,105,963,99,1104,89,1164,80,1164,85,1104,94,963,105,821,110,582,111"/>
+<area shape="poly" id="edge21_Node000018_Node000009" title=" " alt="" coords="566,91,641,79,642,85,566,96"/>
+</map>

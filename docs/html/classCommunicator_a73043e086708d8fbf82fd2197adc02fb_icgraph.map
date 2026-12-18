@@ -1,0 +1,19 @@
+<map id="Communicator::recvAll" name="Communicator::recvAll">
+<area shape="rect" id="Node000001" title="Гарантированный приём size байт" alt="" coords="1063,81,1233,107"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="804,5,1015,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1096,80,1014,53,952,33,954,28,1015,47,1097,74"/>
+<area shape="rect" id="Node000003" href="$classCommunicator.html#aa5cff891d559578d964a63c9957005c5" title="Чтение ответа сервера (OK/ERR)" alt="" coords="555,56,751,81"/>
+<area shape="poly" id="edge6_Node000001_Node000003" title=" " alt="" coords="1049,92,751,76,752,71,1049,86"/>
+<area shape="rect" id="Node000007" href="$classCommunicator.html#a41d5197b479029e76b19f22f572caa08" title="Низкоуровневый приём" alt="" coords="807,107,1012,132"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1049,107,1013,111,1012,106,1048,102"/>
+<area shape="rect" id="Node000008" href="$classCommunicator.html#ae638304950a080fd9c50dfc032f3dd86" title="Передать векторы (шаги 6&#45;8 ТЗ) и собрать результаты (шаг 9)" alt="" coords="551,151,756,176"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1109,115,1065,133,1015,147,949,158,881,165,756,169,756,164,880,160,948,153,1014,142,1063,128,1107,110"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="831,36,719,59,718,53,830,31"/>
+<area shape="rect" id="Node000004" href="$classCommunicator.html#aa635c177ac60586e3a01ab565e185eea" title="Отправить MSG и получить ответ сервера" alt="" coords="295,63,503,88"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="542,74,503,75,503,70,542,69"/>
+<area shape="rect" id="Node000005" href="$classUserInterface.html#a6d8d6d6b6900823be51259efba78b400" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="108,100,247,125"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="310,93,247,104,246,98,309,88"/>
+<area shape="rect" id="Node000006" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,100,60,125"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="94,115,60,115,60,110,94,110"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="536,154,247,123,247,117,537,148"/>
+</map>

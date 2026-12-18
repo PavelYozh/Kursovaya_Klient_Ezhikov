@@ -1,0 +1,7 @@
+<map id="Communicator::sendVectors" name="Communicator::sendVectors">
+<area shape="rect" id="Node000001" title="Передать векторы (шаги 6&#45;8 ТЗ) и собрать результаты (шаг 9)" alt="" coords="5,31,211,56"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="261,5,431,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,30,247,26,247,31,211,35"/>
+<area shape="rect" id="Node000003" href="$classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83" title="Гарантированная отправка size байт" alt="" coords="259,55,433,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,51,246,55,245,60,211,56"/>
+</map>

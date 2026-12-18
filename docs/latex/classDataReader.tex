@@ -1,0 +1,104 @@
+\doxysection{Класс Data\+Reader}
+\hypertarget{classDataReader}{}\label{classDataReader}\index{DataReader@{DataReader}}
+
+
+Класс для чтения числовых векторов из двоичного файла  
+
+
+
+
+{\ttfamily \#include $<$datareader.\+h$>$}
+
+
+
+Граф связей класса Data\+Reader\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classDataReader__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDataReader_aabf8e750c505df1c8a207db8a2f44b38}{Data\+Reader}} (const std\+::string \&\mbox{\hyperlink{classDataReader_a9a07533f2ba9489ccc196d608196711a}{file\+Name}})
+\begin{DoxyCompactList}\small\item\em Конструктор \end{DoxyCompactList}\item 
+\mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} \mbox{\hyperlink{classDataReader_a4ac7e5c704bef2f3d664f3c51f27f4c7}{read}} ()
+\begin{DoxyCompactList}\small\item\em Читать все векторы из файла \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classDataReader_a9a07533f2ba9489ccc196d608196711a}{file\+Name}}
+\begin{DoxyCompactList}\small\item\em имя читаемого файла \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для чтения числовых векторов из двоичного файла 
+
+Открывает файл в бинарном режиме, проверяет целостность структуры (соответствие N и S реальному размеру файла) и возвращает вектор векторов float. При любой ошибке возбуждает std\+::ios\+\_\+base\+::failure с диагностическим сообщением. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classDataReader_aabf8e750c505df1c8a207db8a2f44b38}\label{classDataReader_aabf8e750c505df1c8a207db8a2f44b38} 
+\index{DataReader@{DataReader}!DataReader@{DataReader}}
+\index{DataReader@{DataReader}!DataReader@{DataReader}}
+\doxysubsubsection{\texorpdfstring{DataReader()}{DataReader()}}
+{\footnotesize\ttfamily Data\+Reader\+::\+Data\+Reader (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em file\+Name} & путь к файлу исходных данных \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classDataReader_a4ac7e5c704bef2f3d664f3c51f27f4c7}\label{classDataReader_a4ac7e5c704bef2f3d664f3c51f27f4c7} 
+\index{DataReader@{DataReader}!read@{read}}
+\index{read@{read}!DataReader@{DataReader}}
+\doxysubsubsection{\texorpdfstring{read()}{read()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} Data\+Reader\+::read (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Читать все векторы из файла 
+
+\begin{DoxyReturn}{Возвращает}
+набор векторов (Binary\+Data) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::ios\+\_\+base\+::failure} & при ошибке открытия, чтения или структуры файла \\
+\hline
+\end{DoxyExceptions}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classDataReader_a4ac7e5c704bef2f3d664f3c51f27f4c7_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classDataReader_a9a07533f2ba9489ccc196d608196711a}\label{classDataReader_a9a07533f2ba9489ccc196d608196711a} 
+\index{DataReader@{DataReader}!fileName@{fileName}}
+\index{fileName@{fileName}!DataReader@{DataReader}}
+\doxysubsubsection{\texorpdfstring{fileName}{fileName}}
+{\footnotesize\ttfamily std\+::string Data\+Reader\+::file\+Name\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+имя читаемого файла 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{datareader_8h}{datareader.\+h}}\item 
+\mbox{\hyperlink{datareader_8cpp}{datareader.\+cpp}}\end{DoxyCompactItemize}

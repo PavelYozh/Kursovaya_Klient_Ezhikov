@@ -1,0 +1,51 @@
+\doxysection{Файл communicator.\+h}
+\hypertarget{communicator_8h}{}\label{communicator_8h}\index{communicator.h@{communicator.h}}
+
+
+Модуль сетевого взаимодействия с сервером  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$cstdint$>$}\newline
+{\ttfamily \#include $<$cstddef$>$}\newline
+{\ttfamily \#include "{}datareader.\+h"{}}\newline
+Граф включаемых заголовочных файлов для communicator.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=328pt]{communicator_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=286pt]{communicator_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classCommunicator}{Communicator}}
+\begin{DoxyCompactList}\small\item\em Класс клиентского TCP-\/соединения \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Модуль сетевого взаимодействия с сервером 
+
+\begin{DoxyAuthor}{Автор}
+Ежиков П.\+Д. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+2026 
+\end{DoxyDate}
+\begin{DoxyWarning}{Предупреждения}
+Учебный пример
+\end{DoxyWarning}
+Реализует клиентское TCP-\/соединение (IPv4) с сервером. Фазы работы\+: подготовка → установка → аутентификация → обмен → завершение. Таймаут приёма установлен в 180 секунд (ТЗ). Поддерживает как IP-\/адреса, так и имена хостов (getaddrinfo). 

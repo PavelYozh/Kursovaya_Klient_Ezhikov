@@ -1,0 +1,229 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}Communicator}
+    \subitem {Communicator}, \hyperpage{11}
+
+  \indexspace
+
+  \item {authenticate}
+    \subitem {Communicator}, \hyperpage{12}
+  \item {Authenticator}, \hyperpage{5}
+    \subitem {Authenticator}, \hyperpage{6}
+    \subitem {authFile}, \hyperpage{9}
+    \subitem {computeHash}, \hyperpage{6}
+    \subitem {formMessage}, \hyperpage{7}
+    \subitem {generateSalt}, \hyperpage{8}
+    \subitem {getLogin}, \hyperpage{8}
+    \subitem {getSalt}, \hyperpage{8}
+    \subitem {loadCredentials}, \hyperpage{8}
+    \subitem {login}, \hyperpage{9}
+    \subitem {password}, \hyperpage{9}
+    \subitem {salt16}, \hyperpage{9}
+  \item {authenticator.cpp}, \hyperpage{29}
+    \subitem {HASH\_HEX\_LEN}, \hyperpage{29}
+    \subitem {SALT\_HEX\_LEN}, \hyperpage{29}
+  \item {authenticator.h}, \hyperpage{30}
+  \item {authFile}
+    \subitem {Authenticator}, \hyperpage{9}
+  \item {authFileName}
+    \subitem {Params}, \hyperpage{23}
+
+  \indexspace
+
+  \item {BinaryData}
+    \subitem {datareader.h}, \hyperpage{37}
+
+  \indexspace
+
+  \item {Communicator}, \hyperpage{10}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Communicator}, 
+		\hyperpage{11}
+    \subitem {authenticate}, \hyperpage{12}
+    \subitem {Communicator}, \hyperpage{11}
+    \subitem {connect}, \hyperpage{12}
+    \subitem {disconnect}, \hyperpage{13}
+    \subitem {drainLineEnd}, \hyperpage{14}
+    \subitem {getSocket}, \hyperpage{14}
+    \subitem {operator=}, \hyperpage{14}
+    \subitem {readStatus}, \hyperpage{14}
+    \subitem {receiveData}, \hyperpage{15}
+    \subitem {recvAll}, \hyperpage{15}
+    \subitem {sendAll}, \hyperpage{16}
+    \subitem {sendData}, \hyperpage{16}
+    \subitem {sendVectors}, \hyperpage{16}
+    \subitem {serverAddress}, \hyperpage{17}
+    \subitem {serverPort}, \hyperpage{17}
+    \subitem {socket\_fd}, \hyperpage{18}
+  \item {communicator.cpp}, \hyperpage{32}
+    \subitem {ctx}, \hyperpage{32}
+    \subitem {SALT\_HASH\_LEN\_MIN}, \hyperpage{33}
+    \subitem {TIMEOUT\_SEC}, \hyperpage{33}
+  \item {communicator.h}, \hyperpage{33}
+  \item {computeHash}
+    \subitem {Authenticator}, \hyperpage{6}
+  \item {connect}
+    \subitem {Communicator}, \hyperpage{12}
+  \item {ctx}
+    \subitem {communicator.cpp}, \hyperpage{32}
+
+  \indexspace
+
+  \item {DataReader}, \hyperpage{18}
+    \subitem {DataReader}, \hyperpage{19}
+    \subitem {fileName}, \hyperpage{20}
+    \subitem {read}, \hyperpage{19}
+  \item {datareader.cpp}, \hyperpage{35}
+  \item {datareader.h}, \hyperpage{36}
+    \subitem {BinaryData}, \hyperpage{37}
+  \item {DataWriter}, \hyperpage{20}
+    \subitem {DataWriter}, \hyperpage{21}
+    \subitem {fileName}, \hyperpage{22}
+    \subitem {write}, \hyperpage{21}
+  \item {datawriter.cpp}, \hyperpage{38}
+  \item {datawriter.h}, \hyperpage{38}
+  \item {defaultAuthFile}
+    \subitem {UserInterface}, \hyperpage{25}
+  \item {desc}
+    \subitem {UserInterface}, \hyperpage{28}
+  \item {disconnect}
+    \subitem {Communicator}, \hyperpage{13}
+  \item {drainLineEnd}
+    \subitem {Communicator}, \hyperpage{14}
+
+  \indexspace
+
+  \item {fileName}
+    \subitem {DataReader}, \hyperpage{20}
+    \subitem {DataWriter}, \hyperpage{22}
+  \item {formMessage}
+    \subitem {Authenticator}, \hyperpage{7}
+
+  \indexspace
+
+  \item {generateSalt}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {getDescription}
+    \subitem {UserInterface}, \hyperpage{25}
+  \item {getLogin}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {getParams}
+    \subitem {UserInterface}, \hyperpage{26}
+  \item {getSalt}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {getSocket}
+    \subitem {Communicator}, \hyperpage{14}
+
+  \indexspace
+
+  \item {HASH\_HEX\_LEN}
+    \subitem {authenticator.cpp}, \hyperpage{29}
+
+  \indexspace
+
+  \item {inputFileName}
+    \subitem {Params}, \hyperpage{23}
+  \item {interface.cpp}, \hyperpage{40}
+  \item {interface.h}, \hyperpage{40}
+
+  \indexspace
+
+  \item {loadCredentials}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {login}
+    \subitem {Authenticator}, \hyperpage{9}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{43}
+  \item {main.cpp}, \hyperpage{42}
+    \subitem {main}, \hyperpage{43}
+
+  \indexspace
+
+  \item {operator=}
+    \subitem {Communicator}, \hyperpage{14}
+  \item {outputFileName}
+    \subitem {Params}, \hyperpage{23}
+
+  \indexspace
+
+  \item {Params}, \hyperpage{22}
+    \subitem {authFileName}, \hyperpage{23}
+    \subitem {inputFileName}, \hyperpage{23}
+    \subitem {outputFileName}, \hyperpage{23}
+    \subitem {serverAddress}, \hyperpage{23}
+    \subitem {serverPort}, \hyperpage{23}
+  \item {params}
+    \subitem {UserInterface}, \hyperpage{28}
+  \item {params.h}, \hyperpage{44}
+  \item {parseArgs}
+    \subitem {UserInterface}, \hyperpage{26}
+  \item {password}
+    \subitem {Authenticator}, \hyperpage{9}
+
+  \indexspace
+
+  \item {read}
+    \subitem {DataReader}, \hyperpage{19}
+  \item {readStatus}
+    \subitem {Communicator}, \hyperpage{14}
+  \item {receiveData}
+    \subitem {Communicator}, \hyperpage{15}
+  \item {recvAll}
+    \subitem {Communicator}, \hyperpage{15}
+  \item {run}
+    \subitem {UserInterface}, \hyperpage{27}
+
+  \indexspace
+
+  \item {salt16}
+    \subitem {Authenticator}, \hyperpage{9}
+  \item {SALT\_HASH\_LEN\_MIN}
+    \subitem {communicator.cpp}, \hyperpage{33}
+  \item {SALT\_HEX\_LEN}
+    \subitem {authenticator.cpp}, \hyperpage{29}
+  \item {sendAll}
+    \subitem {Communicator}, \hyperpage{16}
+  \item {sendData}
+    \subitem {Communicator}, \hyperpage{16}
+  \item {sendVectors}
+    \subitem {Communicator}, \hyperpage{16}
+  \item {serverAddress}
+    \subitem {Communicator}, \hyperpage{17}
+    \subitem {Params}, \hyperpage{23}
+  \item {serverPort}
+    \subitem {Communicator}, \hyperpage{17}
+    \subitem {Params}, \hyperpage{23}
+  \item {socket\_fd}
+    \subitem {Communicator}, \hyperpage{18}
+
+  \indexspace
+
+  \item {TIMEOUT\_SEC}
+    \subitem {communicator.cpp}, \hyperpage{33}
+
+  \indexspace
+
+  \item {UserInterface}, \hyperpage{24}
+    \subitem {defaultAuthFile}, \hyperpage{25}
+    \subitem {desc}, \hyperpage{28}
+    \subitem {getDescription}, \hyperpage{25}
+    \subitem {getParams}, \hyperpage{26}
+    \subitem {params}, \hyperpage{28}
+    \subitem {parseArgs}, \hyperpage{26}
+    \subitem {run}, \hyperpage{27}
+    \subitem {UserInterface}, \hyperpage{25}
+    \subitem {vm}, \hyperpage{28}
+
+  \indexspace
+
+  \item {vm}
+    \subitem {UserInterface}, \hyperpage{28}
+
+  \indexspace
+
+  \item {write}
+    \subitem {DataWriter}, \hyperpage{21}
+
+\end{theindex}

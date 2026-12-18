@@ -1,0 +1,7 @@
+<map id="Authenticator::formMessage" name="Authenticator::formMessage">
+<area shape="rect" id="Node000001" title="Собрать MSG = LOGIN || SALT16 || HASH (без терминатора)" alt="" coords="5,31,212,56"/>
+<area shape="rect" id="Node000002" href="$classAuthenticator.html#ab31b9ec1a8c276950e7e773bab062867" title="Вычислить HASH = SHA256(salt || PASSWORD) в hex верхнего регистра" alt="" coords="260,5,468,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,30,246,27,247,32,212,36"/>
+<area shape="rect" id="Node000003" href="$classAuthenticator.html#aeb0de37f54c3fad7f3c5b5a6a3b09d91" title="Сформировать случайную соль SALT (64 бита) как 16 hex&#45;цифр" alt="" coords="263,55,465,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,50,250,54,249,59,212,56"/>
+</map>

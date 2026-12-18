@@ -1,0 +1,49 @@
+\doxysection{Файл datawriter.\+h}
+\hypertarget{datawriter_8h}{}\label{datawriter_8h}\index{datawriter.h@{datawriter.h}}
+
+
+Модуль записи результатов в двоичный файл  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+Граф включаемых заголовочных файлов для datawriter.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{datawriter_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=264pt]{datawriter_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classDataWriter}{Data\+Writer}}
+\begin{DoxyCompactList}\small\item\em Класс для записи результатов вычислений в двоичный файл \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Модуль записи результатов в двоичный файл 
+
+\begin{DoxyAuthor}{Автор}
+Ежиков П.\+Д. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+2026
+\end{DoxyDate}
+Формат файла результатов (ТЗ 4.\+2.\+5)\+:
+\begin{DoxyItemize}
+\item uint32\+\_\+t количество результатов (4 байта);
+\item далее N значений float (по 4 байта каждое). 
+\end{DoxyItemize}

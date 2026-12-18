@@ -1,0 +1,12 @@
+<map id="interface.h" name="interface.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="197,5,289,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,205,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,33,141,75,139,70,219,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="213,152,272,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,31,245,138,240,138,240,31"/>
+<area shape="rect" id="Node000004" href="$params_8h.html" title="Структура параметров командной строки" alt="" coords="280,79,363,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="257,29,300,68,297,71,254,33"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="310,106,267,145,264,141,307,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="296,152,363,177"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="325,104,329,138,324,139,320,105"/>
+</map>

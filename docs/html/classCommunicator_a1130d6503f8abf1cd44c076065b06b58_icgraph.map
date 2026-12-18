@@ -1,0 +1,11 @@
+<map id="Communicator::drainLineEnd" name="Communicator::drainLineEnd">
+<area shape="rect" id="Node000001" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="795,5,1005,31"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#aa5cff891d559578d964a63c9957005c5" title="Чтение ответа сервера (OK/ERR)" alt="" coords="551,5,747,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="781,21,747,21,747,15,781,15"/>
+<area shape="rect" id="Node000003" href="$classCommunicator.html#aa635c177ac60586e3a01ab565e185eea" title="Отправить MSG и получить ответ сервера" alt="" coords="295,5,503,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="537,21,503,21,503,15,537,15"/>
+<area shape="rect" id="Node000004" href="$classUserInterface.html#a6d8d6d6b6900823be51259efba78b400" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="108,5,247,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="281,21,247,21,247,15,281,15"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

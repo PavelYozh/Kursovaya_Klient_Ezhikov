@@ -1,0 +1,9 @@
+<map id="Authenticator::computeHash" name="Authenticator::computeHash">
+<area shape="rect" id="Node000001" title="Вычислить HASH = SHA256(salt || PASSWORD) в hex верхнего регистра" alt="" coords="549,5,757,31"/>
+<area shape="rect" id="Node000002" href="$classAuthenticator.html#afa57d5b21c137f9cc39d60f4db3aba9c" title="Собрать MSG = LOGIN || SALT16 || HASH (без терминатора)" alt="" coords="295,5,501,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="536,21,502,21,502,15,536,15"/>
+<area shape="rect" id="Node000003" href="$classUserInterface.html#a6d8d6d6b6900823be51259efba78b400" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="108,5,247,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="281,21,247,21,247,15,281,15"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

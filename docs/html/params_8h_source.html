@@ -1,0 +1,131 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vclient: Исходный файл params.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vclient<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Сетевой клиент клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('params_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">params.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="params_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structParams.html">   18</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structParams.html">Params</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structParams.html#a8ba0ceff27b28a029af7cfe579ab2c55">   19</a></span>    std::string <a class="code hl_variable" href="structParams.html#a8ba0ceff27b28a029af7cfe579ab2c55">serverAddress</a>;      </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="structParams.html#a74c9b415d4c76a04bf304972649527e4">   20</a></span>    uint16_t    <a class="code hl_variable" href="structParams.html#a74c9b415d4c76a04bf304972649527e4">serverPort</a> = 33333; </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="structParams.html#aabcc92a47270dfcc9884d78db6038423">   21</a></span>    std::string <a class="code hl_variable" href="structParams.html#aabcc92a47270dfcc9884d78db6038423">inputFileName</a>;      </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="structParams.html#aa6169f0b4f998159b2cce79b3674af60">   22</a></span>    std::string <a class="code hl_variable" href="structParams.html#aa6169f0b4f998159b2cce79b3674af60">outputFileName</a>;     </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="structParams.html#abce885c0404b0d99213015882b1ce7b9">   23</a></span>    std::string <a class="code hl_variable" href="structParams.html#abce885c0404b0d99213015882b1ce7b9">authFileName</a>;       </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>};</div>
+</div>
+<div class="ttc" id="astructParams_html"><div class="ttname"><a href="structParams.html">Params</a></div><div class="ttdef"><b>Definition</b> params.h:18</div></div>
+<div class="ttc" id="astructParams_html_a74c9b415d4c76a04bf304972649527e4"><div class="ttname"><a href="structParams.html#a74c9b415d4c76a04bf304972649527e4">Params::serverPort</a></div><div class="ttdeci">uint16_t serverPort</div><div class="ttdoc">порт сервера, умолчание 33333</div><div class="ttdef"><b>Definition</b> params.h:20</div></div>
+<div class="ttc" id="astructParams_html_a8ba0ceff27b28a029af7cfe579ab2c55"><div class="ttname"><a href="structParams.html#a8ba0ceff27b28a029af7cfe579ab2c55">Params::serverAddress</a></div><div class="ttdeci">std::string serverAddress</div><div class="ttdoc">сетевой адрес сервера (обязательный)</div><div class="ttdef"><b>Definition</b> params.h:19</div></div>
+<div class="ttc" id="astructParams_html_aa6169f0b4f998159b2cce79b3674af60"><div class="ttname"><a href="structParams.html#aa6169f0b4f998159b2cce79b3674af60">Params::outputFileName</a></div><div class="ttdeci">std::string outputFileName</div><div class="ttdoc">имя файла результатов (обязательный)</div><div class="ttdef"><b>Definition</b> params.h:22</div></div>
+<div class="ttc" id="astructParams_html_aabcc92a47270dfcc9884d78db6038423"><div class="ttname"><a href="structParams.html#aabcc92a47270dfcc9884d78db6038423">Params::inputFileName</a></div><div class="ttdeci">std::string inputFileName</div><div class="ttdoc">имя файла исходных данных (обязательный)</div><div class="ttdef"><b>Definition</b> params.h:21</div></div>
+<div class="ttc" id="astructParams_html_abce885c0404b0d99213015882b1ce7b9"><div class="ttname"><a href="structParams.html#abce885c0404b0d99213015882b1ce7b9">Params::authFileName</a></div><div class="ttdeci">std::string authFileName</div><div class="ttdoc">файл LOGIN:PASSWORD, умолчание ~/.config/vclient.conf</div><div class="ttdef"><b>Definition</b> params.h:23</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="params_8h.html">params.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

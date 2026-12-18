@@ -1,0 +1,9 @@
+<map id="params.h" name="params.h">
+<area shape="rect" id="Node000001" title="Структура параметров командной строки" alt="" coords="76,5,159,31"/>
+<area shape="rect" id="Node000002" href="$interface_8h.html" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="71,79,163,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,44,120,79,115,79,115,44"/>
+<area shape="rect" id="Node000003" href="$interface_8cpp.html" title=" " alt="" coords="5,152,112,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,116,70,154,66,150,97,113"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Главная функция программы&#45;клиента vclient." alt="" coords="136,152,219,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="138,113,170,150,166,154,134,116"/>
+</map>

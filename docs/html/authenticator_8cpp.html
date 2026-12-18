@@ -1,0 +1,207 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vclient: Файл authenticator.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vclient<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Сетевой клиент клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('authenticator_8cpp.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#var-members">Переменные</a>  </div>
+  <div class="headertitle"><div class="title">Файл authenticator.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;<a class="el" href="authenticator_8h_source.html">authenticator.h</a>&quot;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
+<code>#include &lt;cryptopp/osrng.h&gt;</code><br />
+<code>#include &lt;cryptopp/sha.h&gt;</code><br />
+<code>#include &lt;cryptopp/hex.h&gt;</code><br />
+<code>#include &lt;cryptopp/filters.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для authenticator.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="authenticator_8cpp__incl.png" border="0" usemap="#aauthenticator_8cpp" alt=""/></div>
+<map name="aauthenticator_8cpp" id="aauthenticator_8cpp">
+<area shape="rect" title=" " alt="" coords="473,5,607,31"/>
+<area shape="rect" href="authenticator_8h.html" title="Модуль аутентификации клиента" alt="" coords="5,79,125,104"/>
+<area shape="poly" title=" " alt="" coords="473,32,139,81,139,81,138,76,138,76,472,27"/>
+<area shape="rect" title=" " alt="" coords="150,79,223,104"/>
+<area shape="poly" title=" " alt="" coords="479,33,238,81,237,76,478,28"/>
+<area shape="rect" title=" " alt="" coords="248,79,323,104"/>
+<area shape="poly" title=" " alt="" coords="500,33,337,78,336,73,498,28"/>
+<area shape="rect" title=" " alt="" coords="347,79,421,104"/>
+<area shape="poly" title=" " alt="" coords="516,33,423,75,421,70,514,28"/>
+<area shape="rect" title=" " alt="" coords="446,79,533,104"/>
+<area shape="poly" title=" " alt="" coords="534,33,508,69,503,66,529,29"/>
+<area shape="rect" title=" " alt="" coords="557,79,624,104"/>
+<area shape="poly" title=" " alt="" coords="551,29,577,66,572,69,546,33"/>
+<area shape="rect" title=" " alt="" coords="648,79,779,104"/>
+<area shape="poly" title=" " alt="" coords="569,28,673,71,671,76,567,33"/>
+<area shape="rect" title=" " alt="" coords="803,79,922,104"/>
+<area shape="poly" title=" " alt="" coords="592,28,798,73,797,78,591,33"/>
+<area shape="rect" title=" " alt="" coords="946,79,1065,104"/>
+<area shape="poly" title=" " alt="" coords="608,27,933,76,932,81,607,32"/>
+<area shape="rect" title=" " alt="" coords="1089,79,1221,104"/>
+<area shape="poly" title=" " alt="" coords="608,23,813,45,1075,76,1074,81,812,50,607,29"/>
+<area shape="rect" title=" " alt="" coords="36,152,95,177"/>
+<area shape="poly" title=" " alt="" coords="68,104,68,138,63,138,63,104"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Переменные</h2></td></tr>
+<tr class="memitem:a24bf64281591496fa349b3ecdc0ef918" id="r_a24bf64281591496fa349b3ecdc0ef918"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="authenticator_8cpp.html#a24bf64281591496fa349b3ecdc0ef918">SALT_HEX_LEN</a> = 16</td></tr>
+<tr class="memdesc:a24bf64281591496fa349b3ecdc0ef918"><td class="mdescLeft">&#160;</td><td class="mdescRight">16 hex-цифр = 64 бита  <br /></td></tr>
+<tr class="separator:a24bf64281591496fa349b3ecdc0ef918"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b34de9b932bdecddaa4620a7038efb2" id="r_a1b34de9b932bdecddaa4620a7038efb2"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="authenticator_8cpp.html#a1b34de9b932bdecddaa4620a7038efb2">HASH_HEX_LEN</a> = 64</td></tr>
+<tr class="memdesc:a1b34de9b932bdecddaa4620a7038efb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">SHA-256: 32 байта = 64 hex-цифры  <br /></td></tr>
+<tr class="separator:a1b34de9b932bdecddaa4620a7038efb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Переменные</h2>
+<a id="a1b34de9b932bdecddaa4620a7038efb2" name="a1b34de9b932bdecddaa4620a7038efb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b34de9b932bdecddaa4620a7038efb2">&#9670;&#160;</a></span>HASH_HEX_LEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr size_t HASH_HEX_LEN = 64</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>SHA-256: 32 байта = 64 hex-цифры </p>
+
+</div>
+</div>
+<a id="a24bf64281591496fa349b3ecdc0ef918" name="a24bf64281591496fa349b3ecdc0ef918"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24bf64281591496fa349b3ecdc0ef918">&#9670;&#160;</a></span>SALT_HEX_LEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr size_t SALT_HEX_LEN = 16</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>16 hex-цифр = 64 бита </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="authenticator_8cpp.html">authenticator.cpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

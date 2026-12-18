@@ -1,0 +1,428 @@
+\doxysection{Класс Communicator}
+\hypertarget{classCommunicator}{}\label{classCommunicator}\index{Communicator@{Communicator}}
+
+
+Класс клиентского TCP-\/соединения  
+
+
+
+
+{\ttfamily \#include $<$communicator.\+h$>$}
+
+
+
+Граф связей класса Communicator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=205pt]{classCommunicator__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCommunicator_a08a2b7915f25405b4e6417ac2ef0f954}{Communicator}} (const std\+::string \&addr, uint16\+\_\+t port)
+\begin{DoxyCompactList}\small\item\em Конструктор \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}{\texorpdfstring{$\sim$}{\string~}\+Communicator}} ()
+\begin{DoxyCompactList}\small\item\em Деструктор — закрывает сокет, если соединение открыто \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCommunicator_a585580a6c3cc56967ad48afd6e17c4d0}{Communicator}} (const \mbox{\hyperlink{classCommunicator}{Communicator}} \&)=delete
+\item 
+\mbox{\hyperlink{classCommunicator}{Communicator}} \& \mbox{\hyperlink{classCommunicator_a341b29af403df9095ba3fa3333270e12}{operator=}} (const \mbox{\hyperlink{classCommunicator}{Communicator}} \&)=delete
+\item 
+void \mbox{\hyperlink{classCommunicator_a509b79ed420df7fee5697038bdf936a1}{connect}} ()
+\begin{DoxyCompactList}\small\item\em Создать сокет, привязать свой адрес, установить соединение \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_aa5279ffb7640a2564924e0f1a7e2cd15}{disconnect}} ()
+\begin{DoxyCompactList}\small\item\em Завершить соединение (close) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_aa635c177ac60586e3a01ab565e185eea}{authenticate}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Отправить MSG и получить ответ сервера \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a7c7c5885615c1923c3d429b3fbeb0854}{send\+Data}} (const void \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Низкоуровневая отправка \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a41d5197b479029e76b19f22f572caa08}{receive\+Data}} (void \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Низкоуровневый приём \end{DoxyCompactList}\item 
+std\+::vector$<$ float $>$ \mbox{\hyperlink{classCommunicator_ae638304950a080fd9c50dfc032f3dd86}{send\+Vectors}} (const \mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} \&data)
+\begin{DoxyCompactList}\small\item\em Передать векторы (шаги 6-\/8 ТЗ) и собрать результаты (шаг 9) \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCommunicator_a3c1c7c22eca84e624d1a1f3862f14ec1}{get\+Socket}} () const
+\begin{DoxyCompactList}\small\item\em Получить дескриптор сокета (для модульных тестов) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classCommunicator_a95d6a50d9e060384c93067e73a9f1f83}{send\+All}} (const void \texorpdfstring{$\ast$}{*}buf, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Гарантированная отправка size байт \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a73043e086708d8fbf82fd2197adc02fb}{recv\+All}} (void \texorpdfstring{$\ast$}{*}buf, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Гарантированный приём size байт \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classCommunicator_aa5cff891d559578d964a63c9957005c5}{read\+Status}} ()
+\begin{DoxyCompactList}\small\item\em Чтение ответа сервера (OK/\+ERR) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a1130d6503f8abf1cd44c076065b06b58}{drain\+Line\+End}} ()
+\begin{DoxyCompactList}\small\item\em Неблокирующий дренаж терминатора строки (\textbackslash{}r~\newline
+) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classCommunicator_a3cf8d1c3106ff7355bef3592de57d9d7}{server\+Address}}
+\begin{DoxyCompactList}\small\item\em адрес сервера \end{DoxyCompactList}\item 
+uint16\+\_\+t \mbox{\hyperlink{classCommunicator_a8edba811f1a2824a785b99edb53079e8}{server\+Port}}
+\begin{DoxyCompactList}\small\item\em порт сервера \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCommunicator_a4286b8f26692edf51e4b650226a1b2f0}{socket\+\_\+fd}} = -\/1
+\begin{DoxyCompactList}\small\item\em дескриптор сокета \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс клиентского TCP-\/соединения 
+
+Инкапсулирует сокет, адрес сервера и методы обмена данными. Копирование запрещено (delete). Гарантирует закрытие сокета в деструкторе. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classCommunicator_a08a2b7915f25405b4e6417ac2ef0f954}\label{classCommunicator_a08a2b7915f25405b4e6417ac2ef0f954} 
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{Communicator()}{Communicator()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Communicator\+::\+Communicator (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{addr,  }\item[{uint16\+\_\+t}]{port }\end{DoxyParamCaption})}
+
+
+
+Конструктор 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em addr} & адрес сервера (IPv4 или hostname) \\
+\hline
+\mbox{\texttt{ in}}  & {\em port} & порт сервера \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}\label{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391} 
+\index{Communicator@{Communicator}!````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}}
+\index{````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Communicator()}{\string~Communicator()}}
+{\footnotesize\ttfamily Communicator\+::\texorpdfstring{$\sim$}{\string~}\+Communicator (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Деструктор — закрывает сокет, если соединение открыто 
+
+\Hypertarget{classCommunicator_a585580a6c3cc56967ad48afd6e17c4d0}\label{classCommunicator_a585580a6c3cc56967ad48afd6e17c4d0} 
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{Communicator()}{Communicator()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Communicator\+::\+Communicator (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classCommunicator}{Communicator}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+\doxysubsection{Методы}
+\Hypertarget{classCommunicator_aa635c177ac60586e3a01ab565e185eea}\label{classCommunicator_aa635c177ac60586e3a01ab565e185eea} 
+\index{Communicator@{Communicator}!authenticate@{authenticate}}
+\index{authenticate@{authenticate}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{authenticate()}{authenticate()}}
+{\footnotesize\ttfamily void Communicator\+::authenticate (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Отправить MSG и получить ответ сервера 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & сообщение аутентификации (LOGIN\texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|}\+SALT16\texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|}\+HASH) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::invalid\+\_\+argument} & если MSG некорректной длины \\
+\hline
+{\em std\+::runtime\+\_\+error} & при ответе ERR или неожиданном ответе \\
+\hline
+\end{DoxyExceptions}
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_aa635c177ac60586e3a01ab565e185eea_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_aa635c177ac60586e3a01ab565e185eea_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a509b79ed420df7fee5697038bdf936a1}\label{classCommunicator_a509b79ed420df7fee5697038bdf936a1} 
+\index{Communicator@{Communicator}!connect@{connect}}
+\index{connect@{connect}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily void Communicator\+::connect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Создать сокет, привязать свой адрес, установить соединение 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::logic\+\_\+error} & если соединение уже установлено \\
+\hline
+{\em std\+::invalid\+\_\+argument} & если адрес сервера не задан \\
+\hline
+{\em std\+::system\+\_\+error} & при ошибках socket/bind/connect/setsockopt \\
+\hline
+{\em std\+::runtime\+\_\+error} & при ошибках getaddrinfo \\
+\hline
+\end{DoxyExceptions}
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=281pt]{classCommunicator_a509b79ed420df7fee5697038bdf936a1_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a509b79ed420df7fee5697038bdf936a1_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_aa5279ffb7640a2564924e0f1a7e2cd15}\label{classCommunicator_aa5279ffb7640a2564924e0f1a7e2cd15} 
+\index{Communicator@{Communicator}!disconnect@{disconnect}}
+\index{disconnect@{disconnect}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{disconnect()}{disconnect()}}
+{\footnotesize\ttfamily void Communicator\+::disconnect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Завершить соединение (close) 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::system\+\_\+error} & при ошибке close \\
+\hline
+\end{DoxyExceptions}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_aa5279ffb7640a2564924e0f1a7e2cd15_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a1130d6503f8abf1cd44c076065b06b58}\label{classCommunicator_a1130d6503f8abf1cd44c076065b06b58} 
+\index{Communicator@{Communicator}!drainLineEnd@{drainLineEnd}}
+\index{drainLineEnd@{drainLineEnd}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{drainLineEnd()}{drainLineEnd()}}
+{\footnotesize\ttfamily void Communicator\+::drain\+Line\+End (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Неблокирующий дренаж терминатора строки (\textbackslash{}r~\newline
+) 
+
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a1130d6503f8abf1cd44c076065b06b58_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a1130d6503f8abf1cd44c076065b06b58_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a3c1c7c22eca84e624d1a1f3862f14ec1}\label{classCommunicator_a3c1c7c22eca84e624d1a1f3862f14ec1} 
+\index{Communicator@{Communicator}!getSocket@{getSocket}}
+\index{getSocket@{getSocket}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{getSocket()}{getSocket()}}
+{\footnotesize\ttfamily int Communicator\+::get\+Socket (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить дескриптор сокета (для модульных тестов) 
+
+\Hypertarget{classCommunicator_a341b29af403df9095ba3fa3333270e12}\label{classCommunicator_a341b29af403df9095ba3fa3333270e12} 
+\index{Communicator@{Communicator}!operator=@{operator=}}
+\index{operator=@{operator=}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classCommunicator}{Communicator}} \& Communicator\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classCommunicator}{Communicator}} \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+\Hypertarget{classCommunicator_aa5cff891d559578d964a63c9957005c5}\label{classCommunicator_aa5cff891d559578d964a63c9957005c5} 
+\index{Communicator@{Communicator}!readStatus@{readStatus}}
+\index{readStatus@{readStatus}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{readStatus()}{readStatus()}}
+{\footnotesize\ttfamily std\+::string Communicator\+::read\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Чтение ответа сервера (OK/\+ERR) 
+
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_aa5cff891d559578d964a63c9957005c5_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_aa5cff891d559578d964a63c9957005c5_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a41d5197b479029e76b19f22f572caa08}\label{classCommunicator_a41d5197b479029e76b19f22f572caa08} 
+\index{Communicator@{Communicator}!receiveData@{receiveData}}
+\index{receiveData@{receiveData}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{receiveData()}{receiveData()}}
+{\footnotesize\ttfamily void Communicator\+::receive\+Data (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{buffer,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+
+
+Низкоуровневый приём 
+
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a41d5197b479029e76b19f22f572caa08_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a73043e086708d8fbf82fd2197adc02fb}\label{classCommunicator_a73043e086708d8fbf82fd2197adc02fb} 
+\index{Communicator@{Communicator}!recvAll@{recvAll}}
+\index{recvAll@{recvAll}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{recvAll()}{recvAll()}}
+{\footnotesize\ttfamily void Communicator\+::recv\+All (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{buf,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Гарантированный приём size байт 
+
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a73043e086708d8fbf82fd2197adc02fb_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a95d6a50d9e060384c93067e73a9f1f83}\label{classCommunicator_a95d6a50d9e060384c93067e73a9f1f83} 
+\index{Communicator@{Communicator}!sendAll@{sendAll}}
+\index{sendAll@{sendAll}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{sendAll()}{sendAll()}}
+{\footnotesize\ttfamily void Communicator\+::send\+All (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{buf,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Гарантированная отправка size байт 
+
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a95d6a50d9e060384c93067e73a9f1f83_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_a7c7c5885615c1923c3d429b3fbeb0854}\label{classCommunicator_a7c7c5885615c1923c3d429b3fbeb0854} 
+\index{Communicator@{Communicator}!sendData@{sendData}}
+\index{sendData@{sendData}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{sendData()}{sendData()}}
+{\footnotesize\ttfamily void Communicator\+::send\+Data (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{buffer,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+
+
+Низкоуровневая отправка 
+
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_a7c7c5885615c1923c3d429b3fbeb0854_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classCommunicator_ae638304950a080fd9c50dfc032f3dd86}\label{classCommunicator_ae638304950a080fd9c50dfc032f3dd86} 
+\index{Communicator@{Communicator}!sendVectors@{sendVectors}}
+\index{sendVectors@{sendVectors}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{sendVectors()}{sendVectors()}}
+{\footnotesize\ttfamily std\+::vector$<$ float $>$ Communicator\+::send\+Vectors (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{datareader_8h_ac703359fb5d0a637fc805c8568402ac8}{Binary\+Data}} \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Передать векторы (шаги 6-\/8 ТЗ) и собрать результаты (шаг 9) 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em data} & набор векторов \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+вектор результатов (по одному float на вектор) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::system\+\_\+error} & при ошибках отправки/приёма \\
+\hline
+\end{DoxyExceptions}
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_ae638304950a080fd9c50dfc032f3dd86_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classCommunicator_ae638304950a080fd9c50dfc032f3dd86_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classCommunicator_a3cf8d1c3106ff7355bef3592de57d9d7}\label{classCommunicator_a3cf8d1c3106ff7355bef3592de57d9d7} 
+\index{Communicator@{Communicator}!serverAddress@{serverAddress}}
+\index{serverAddress@{serverAddress}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{serverAddress}{serverAddress}}
+{\footnotesize\ttfamily std\+::string Communicator\+::server\+Address\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+адрес сервера 
+
+\Hypertarget{classCommunicator_a8edba811f1a2824a785b99edb53079e8}\label{classCommunicator_a8edba811f1a2824a785b99edb53079e8} 
+\index{Communicator@{Communicator}!serverPort@{serverPort}}
+\index{serverPort@{serverPort}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{serverPort}{serverPort}}
+{\footnotesize\ttfamily uint16\+\_\+t Communicator\+::server\+Port\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+порт сервера 
+
+\Hypertarget{classCommunicator_a4286b8f26692edf51e4b650226a1b2f0}\label{classCommunicator_a4286b8f26692edf51e4b650226a1b2f0} 
+\index{Communicator@{Communicator}!socket\_fd@{socket\_fd}}
+\index{socket\_fd@{socket\_fd}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{socket\_fd}{socket\_fd}}
+{\footnotesize\ttfamily int Communicator\+::socket\+\_\+fd = -\/1\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+дескриптор сокета 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{communicator_8h}{communicator.\+h}}\item 
+\mbox{\hyperlink{communicator_8cpp}{communicator.\+cpp}}\end{DoxyCompactItemize}

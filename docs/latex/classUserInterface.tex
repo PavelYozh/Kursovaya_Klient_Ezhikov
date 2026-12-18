@@ -1,0 +1,245 @@
+\doxysection{Класс User\+Interface}
+\hypertarget{classUserInterface}{}\label{classUserInterface}\index{UserInterface@{UserInterface}}
+
+
+Класс для разбора и валидации параметров командной строки  
+
+
+
+
+{\ttfamily \#include $<$interface.\+h$>$}
+
+
+
+Граф связей класса User\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classUserInterface__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUserInterface_ae6fb70370701b3bd6120e923df9705b0}{User\+Interface}} ()
+\begin{DoxyCompactList}\small\item\em Конструктор класса \doxylink{classUserInterface}{User\+Interface}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18}{parse\+Args}} (int argc, const char \texorpdfstring{$\ast$}{*}const \texorpdfstring{$\ast$}{*}argv)
+\begin{DoxyCompactList}\small\item\em Разбор параметров командной строки \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUserInterface_a6d8d6d6b6900823be51259efba78b400}{run}} ()
+\begin{DoxyCompactList}\small\item\em Выполнение вычислений\+: чтение → сервер → запись \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classUserInterface_ac63b92a289862e414c968af0f9ec2c57}{get\+Description}} () const
+\begin{DoxyCompactList}\small\item\em Получить строку справки \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{structParams}{Params}} \& \mbox{\hyperlink{classUserInterface_a545bae4137a6f46662ce74d624e508a9}{get\+Params}} () const
+\begin{DoxyCompactList}\small\item\em Получить распознанные параметры \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::string \mbox{\hyperlink{classUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569}{default\+Auth\+File}} ()
+\begin{DoxyCompactList}\small\item\em Получить путь к файлу учётных данных по умолчанию \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+po\+::options\+\_\+description \mbox{\hyperlink{classUserInterface_a8732adad80804d2e9faab20fb67e982a}{desc}}
+\begin{DoxyCompactList}\small\item\em описание допустимых параметров для справки \end{DoxyCompactList}\item 
+po\+::variables\+\_\+map \mbox{\hyperlink{classUserInterface_a1e674eb55d4585aad18a6000bcdccd7f}{vm}}
+\begin{DoxyCompactList}\small\item\em ассоциативный массив результатов парсинга \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structParams}{Params}} \mbox{\hyperlink{classUserInterface_ad5078d6d2a0953315f2a03f50fcf91d0}{params}}
+\begin{DoxyCompactList}\small\item\em распознанные параметры \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для разбора и валидации параметров командной строки 
+
+Реализует парсинг параметров с использованием библиотеки boost\+::program\+\_\+options. Хранит распознанные параметры в структуре \doxylink{structParams}{Params}. Метод \doxylink{classUserInterface_a6d8d6d6b6900823be51259efba78b400}{run()} выполняет полный цикл работы программы\+: чтение данных → аутентификация → обмен с сервером → запись результатов. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classUserInterface_ae6fb70370701b3bd6120e923df9705b0}\label{classUserInterface_ae6fb70370701b3bd6120e923df9705b0} 
+\index{UserInterface@{UserInterface}!UserInterface@{UserInterface}}
+\index{UserInterface@{UserInterface}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{UserInterface()}{UserInterface()}}
+{\footnotesize\ttfamily User\+Interface\+::\+User\+Interface (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса \doxylink{classUserInterface}{User\+Interface}. 
+
+Инициализирует парсер с описанием всех параметров и задаёт значение auth\+File\+Name по умолчанию (\texorpdfstring{$\sim$}{\string~}/.config/vclient.\+conf). Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUserInterface_ae6fb70370701b3bd6120e923df9705b0_cgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569}\label{classUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569} 
+\index{UserInterface@{UserInterface}!defaultAuthFile@{defaultAuthFile}}
+\index{defaultAuthFile@{defaultAuthFile}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{defaultAuthFile()}{defaultAuthFile()}}
+{\footnotesize\ttfamily std\+::string User\+Interface\+::default\+Auth\+File (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Получить путь к файлу учётных данных по умолчанию 
+
+\begin{DoxyReturn}{Возвращает}
+путь вида \texorpdfstring{$\sim$}{\string~}/.config/vclient.\+conf 
+\end{DoxyReturn}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classUserInterface_ac63b92a289862e414c968af0f9ec2c57}\label{classUserInterface_ac63b92a289862e414c968af0f9ec2c57} 
+\index{UserInterface@{UserInterface}!getDescription@{getDescription}}
+\index{getDescription@{getDescription}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{getDescription()}{getDescription()}}
+{\footnotesize\ttfamily std\+::string User\+Interface\+::get\+Description (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получить строку справки 
+
+\begin{DoxyReturn}{Возвращает}
+строка с описанием всех параметров программы 
+\end{DoxyReturn}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=317pt]{classUserInterface_ac63b92a289862e414c968af0f9ec2c57_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classUserInterface_a545bae4137a6f46662ce74d624e508a9}\label{classUserInterface_a545bae4137a6f46662ce74d624e508a9} 
+\index{UserInterface@{UserInterface}!getParams@{getParams}}
+\index{getParams@{getParams}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{getParams()}{getParams()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{structParams}{Params}} \& User\+Interface\+::get\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить распознанные параметры 
+
+\begin{DoxyReturn}{Возвращает}
+константная ссылка на структуру \doxylink{structParams}{Params} 
+\end{DoxyReturn}
+\Hypertarget{classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18}\label{classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18} 
+\index{UserInterface@{UserInterface}!parseArgs@{parseArgs}}
+\index{parseArgs@{parseArgs}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{parseArgs()}{parseArgs()}}
+{\footnotesize\ttfamily bool User\+Interface\+::parse\+Args (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{const char \texorpdfstring{$\ast$}{*}const \texorpdfstring{$\ast$}{*}}]{argv }\end{DoxyParamCaption})}
+
+
+
+Разбор параметров командной строки 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em argc} & количество аргументов \\
+\hline
+\mbox{\texttt{ in}}  & {\em argv} & массив аргументов \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true — режим вычислений; false — режим справки (-\/h или нет параметров) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em po\+::required\+\_\+option} & если отсутствует обязательный параметр \\
+\hline
+{\em po\+::unknown\+\_\+option} & если указан неизвестный параметр \\
+\hline
+{\em po\+::invalid\+\_\+command\+\_\+line\+\_\+syntax} & при некорректном синтаксисе \\
+\hline
+{\em std\+::invalid\+\_\+argument} & если порт равен 0 \\
+\hline
+\end{DoxyExceptions}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=294pt]{classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classUserInterface_a6d8d6d6b6900823be51259efba78b400}\label{classUserInterface_a6d8d6d6b6900823be51259efba78b400} 
+\index{UserInterface@{UserInterface}!run@{run}}
+\index{run@{run}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void User\+Interface\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Выполнение вычислений\+: чтение → сервер → запись 
+
+Вызывается из \doxylink{main_8cpp_a3c04138a5bfe5d72780bb7e82a18e627}{main()} после успешного \doxylink{classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18}{parse\+Args()}. Последовательно создаёт \doxylink{classDataReader}{Data\+Reader}, \doxylink{classAuthenticator}{Authenticator}, \doxylink{classCommunicator}{Communicator} и \doxylink{classDataWriter}{Data\+Writer}, выполняя полный цикл работы. 
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::ios\+\_\+base\+::failure} & при ошибках чтения/записи файлов \\
+\hline
+{\em std\+::runtime\+\_\+error} & при ошибке аутентификации \\
+\hline
+{\em std\+::system\+\_\+error} & при ошибках сетевого взаимодействия \\
+\hline
+\end{DoxyExceptions}
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUserInterface_a6d8d6d6b6900823be51259efba78b400_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=261pt]{classUserInterface_a6d8d6d6b6900823be51259efba78b400_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classUserInterface_a8732adad80804d2e9faab20fb67e982a}\label{classUserInterface_a8732adad80804d2e9faab20fb67e982a} 
+\index{UserInterface@{UserInterface}!desc@{desc}}
+\index{desc@{desc}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{desc}{desc}}
+{\footnotesize\ttfamily po\+::options\+\_\+description User\+Interface\+::desc\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+описание допустимых параметров для справки 
+
+\Hypertarget{classUserInterface_ad5078d6d2a0953315f2a03f50fcf91d0}\label{classUserInterface_ad5078d6d2a0953315f2a03f50fcf91d0} 
+\index{UserInterface@{UserInterface}!params@{params}}
+\index{params@{params}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{params}{params}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structParams}{Params}} User\+Interface\+::params\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+распознанные параметры 
+
+\Hypertarget{classUserInterface_a1e674eb55d4585aad18a6000bcdccd7f}\label{classUserInterface_a1e674eb55d4585aad18a6000bcdccd7f} 
+\index{UserInterface@{UserInterface}!vm@{vm}}
+\index{vm@{vm}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{vm}{vm}}
+{\footnotesize\ttfamily po\+::variables\+\_\+map User\+Interface\+::vm\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+ассоциативный массив результатов парсинга 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{interface_8h}{interface.\+h}}\item 
+\mbox{\hyperlink{interface_8cpp}{interface.\+cpp}}\end{DoxyCompactItemize}

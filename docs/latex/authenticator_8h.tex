@@ -1,0 +1,47 @@
+\doxysection{Файл authenticator.\+h}
+\hypertarget{authenticator_8h}{}\label{authenticator_8h}\index{authenticator.h@{authenticator.h}}
+
+
+Модуль аутентификации клиента  
+
+
+{\ttfamily \#include $<$string$>$}\newline
+Граф включаемых заголовочных файлов для authenticator.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{authenticator_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=280pt]{authenticator_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classAuthenticator}{Authenticator}}
+\begin{DoxyCompactList}\small\item\em Класс для формирования сообщения аутентификации \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Модуль аутентификации клиента 
+
+\begin{DoxyAuthor}{Автор}
+Ежиков П.\+Д. 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Версия}
+1.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Дата}
+2026 
+\end{DoxyDate}
+\begin{DoxyWarning}{Предупреждения}
+Реализует схему SHA-\/256 с солью, формируемой клиентом (ТЗ 4.\+2.\+4)
+\end{DoxyWarning}
+Схема аутентификации (формула 1 УМП)\+: MSG = LOGIN \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} SALT16 \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} HASH, HASH = SHA256(SALT16 \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} PASSWORD). Соль — 64-\/битное случайное число, представляемое 16-\/значным шестнадцатеричным числом с дополнением нулями слева. Допустимые цифры\+: 0-\/9, A-\/F (верхний регистр). 

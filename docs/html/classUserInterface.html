@@ -1,0 +1,511 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vclient: Класс UserInterface</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vclient<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Сетевой клиент клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('classUserInterface.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classUserInterface-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс UserInterface</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для разбора и валидации параметров командной строки  
+ <a href="classUserInterface.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="interface_8h_source.html">interface.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса UserInterface:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface__coll__graph.png" border="0" usemap="#aUserInterface_coll__map" alt="Collaboration graph"/></div>
+<map name="aUserInterface_coll__map" id="aUserInterface_coll__map">
+<area shape="rect" title="Класс для разбора и валидации параметров командной строки" alt="" coords="19,315,130,340"/>
+<area shape="rect" href="structParams.html" title=" " alt="" coords="39,227,110,252"/>
+<area shape="poly" title=" " alt="" coords="77,266,77,314,72,314,72,266"/>
+<area shape="rect" title=" " alt="" coords="31,95,118,120"/>
+<area shape="poly" title=" " alt="" coords="77,134,77,226,72,226,72,134"/>
+<area shape="rect" title=" " alt="" coords="5,5,144,45"/>
+<area shape="poly" title=" " alt="" coords="77,59,77,94,72,94,72,59"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">см. легенду</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:ae6fb70370701b3bd6120e923df9705b0" id="r_ae6fb70370701b3bd6120e923df9705b0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#ae6fb70370701b3bd6120e923df9705b0">UserInterface</a> ()</td></tr>
+<tr class="memdesc:ae6fb70370701b3bd6120e923df9705b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор класса <a class="el" href="classUserInterface.html" title="Класс для разбора и валидации параметров командной строки">UserInterface</a>.  <br /></td></tr>
+<tr class="separator:ae6fb70370701b3bd6120e923df9705b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22f7c8a86e554ec4abeb366828fc2a18" id="r_a22f7c8a86e554ec4abeb366828fc2a18"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#a22f7c8a86e554ec4abeb366828fc2a18">parseArgs</a> (int argc, const char *const *argv)</td></tr>
+<tr class="memdesc:a22f7c8a86e554ec4abeb366828fc2a18"><td class="mdescLeft">&#160;</td><td class="mdescRight">Разбор параметров командной строки  <br /></td></tr>
+<tr class="separator:a22f7c8a86e554ec4abeb366828fc2a18"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d8d6d6b6900823be51259efba78b400" id="r_a6d8d6d6b6900823be51259efba78b400"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#a6d8d6d6b6900823be51259efba78b400">run</a> ()</td></tr>
+<tr class="memdesc:a6d8d6d6b6900823be51259efba78b400"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполнение вычислений: чтение → сервер → запись  <br /></td></tr>
+<tr class="separator:a6d8d6d6b6900823be51259efba78b400"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac63b92a289862e414c968af0f9ec2c57" id="r_ac63b92a289862e414c968af0f9ec2c57"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#ac63b92a289862e414c968af0f9ec2c57">getDescription</a> () const</td></tr>
+<tr class="memdesc:ac63b92a289862e414c968af0f9ec2c57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить строку справки  <br /></td></tr>
+<tr class="separator:ac63b92a289862e414c968af0f9ec2c57"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a545bae4137a6f46662ce74d624e508a9" id="r_a545bae4137a6f46662ce74d624e508a9"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structParams.html">Params</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#a545bae4137a6f46662ce74d624e508a9">getParams</a> () const</td></tr>
+<tr class="memdesc:a545bae4137a6f46662ce74d624e508a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить распознанные параметры  <br /></td></tr>
+<tr class="separator:a545bae4137a6f46662ce74d624e508a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:af29f1b57dc4bfc9c2cb2a0ad7155a569" id="r_af29f1b57dc4bfc9c2cb2a0ad7155a569"><td class="memItemLeft" align="right" valign="top">static std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#af29f1b57dc4bfc9c2cb2a0ad7155a569">defaultAuthFile</a> ()</td></tr>
+<tr class="memdesc:af29f1b57dc4bfc9c2cb2a0ad7155a569"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получить путь к файлу учётных данных по умолчанию  <br /></td></tr>
+<tr class="separator:af29f1b57dc4bfc9c2cb2a0ad7155a569"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:a8732adad80804d2e9faab20fb67e982a" id="r_a8732adad80804d2e9faab20fb67e982a"><td class="memItemLeft" align="right" valign="top">po::options_description&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#a8732adad80804d2e9faab20fb67e982a">desc</a></td></tr>
+<tr class="memdesc:a8732adad80804d2e9faab20fb67e982a"><td class="mdescLeft">&#160;</td><td class="mdescRight">описание допустимых параметров для справки  <br /></td></tr>
+<tr class="separator:a8732adad80804d2e9faab20fb67e982a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e674eb55d4585aad18a6000bcdccd7f" id="r_a1e674eb55d4585aad18a6000bcdccd7f"><td class="memItemLeft" align="right" valign="top">po::variables_map&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#a1e674eb55d4585aad18a6000bcdccd7f">vm</a></td></tr>
+<tr class="memdesc:a1e674eb55d4585aad18a6000bcdccd7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">ассоциативный массив результатов парсинга  <br /></td></tr>
+<tr class="separator:a1e674eb55d4585aad18a6000bcdccd7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5078d6d2a0953315f2a03f50fcf91d0" id="r_ad5078d6d2a0953315f2a03f50fcf91d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structParams.html">Params</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classUserInterface.html#ad5078d6d2a0953315f2a03f50fcf91d0">params</a></td></tr>
+<tr class="memdesc:ad5078d6d2a0953315f2a03f50fcf91d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">распознанные параметры  <br /></td></tr>
+<tr class="separator:ad5078d6d2a0953315f2a03f50fcf91d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для разбора и валидации параметров командной строки </p>
+<p>Реализует парсинг параметров с использованием библиотеки boost::program_options. Хранит распознанные параметры в структуре <a class="el" href="structParams.html">Params</a>. Метод <a class="el" href="classUserInterface.html#a6d8d6d6b6900823be51259efba78b400" title="Выполнение вычислений: чтение → сервер → запись">run()</a> выполняет полный цикл работы программы: чтение данных → аутентификация → обмен с сервером → запись результатов. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="ae6fb70370701b3bd6120e923df9705b0" name="ae6fb70370701b3bd6120e923df9705b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6fb70370701b3bd6120e923df9705b0">&#9670;&#160;</a></span>UserInterface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UserInterface::UserInterface </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор класса <a class="el" href="classUserInterface.html" title="Класс для разбора и валидации параметров командной строки">UserInterface</a>. </p>
+<p>Инициализирует парсер с описанием всех параметров и задаёт значение authFileName по умолчанию (~/.config/vclient.conf). </p>
+<div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_ae6fb70370701b3bd6120e923df9705b0_cgraph.png" border="0" usemap="#aclassUserInterface_ae6fb70370701b3bd6120e923df9705b0_cgraph" alt=""/></div>
+<map name="aclassUserInterface_ae6fb70370701b3bd6120e923df9705b0_cgraph" id="aclassUserInterface_ae6fb70370701b3bd6120e923df9705b0_cgraph">
+<area shape="rect" title="Конструктор класса UserInterface." alt="" coords="5,5,212,31"/>
+<area shape="rect" href="classUserInterface.html#af29f1b57dc4bfc9c2cb2a0ad7155a569" title="Получить путь к файлу учётных данных по умолчанию" alt="" coords="260,5,477,31"/>
+<area shape="poly" title=" " alt="" coords="212,15,246,15,246,21,212,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="af29f1b57dc4bfc9c2cb2a0ad7155a569" name="af29f1b57dc4bfc9c2cb2a0ad7155a569"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af29f1b57dc4bfc9c2cb2a0ad7155a569">&#9670;&#160;</a></span>defaultAuthFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string UserInterface::defaultAuthFile </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить путь к файлу учётных данных по умолчанию </p>
+<dl class="section return"><dt>Возвращает</dt><dd>путь вида ~/.config/vclient.conf </dd></dl>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569_icgraph.png" border="0" usemap="#aclassUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569_icgraph" alt=""/></div>
+<map name="aclassUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569_icgraph" id="aclassUserInterface_af29f1b57dc4bfc9c2cb2a0ad7155a569_icgraph">
+<area shape="rect" title="Получить путь к файлу учётных данных по умолчанию" alt="" coords="260,5,477,31"/>
+<area shape="rect" href="classUserInterface.html#ae6fb70370701b3bd6120e923df9705b0" title="Конструктор класса UserInterface." alt="" coords="5,5,212,31"/>
+<area shape="poly" title=" " alt="" coords="246,21,212,21,212,15,246,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ac63b92a289862e414c968af0f9ec2c57" name="ac63b92a289862e414c968af0f9ec2c57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac63b92a289862e414c968af0f9ec2c57">&#9670;&#160;</a></span>getDescription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string UserInterface::getDescription </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получить строку справки </p>
+<dl class="section return"><dt>Возвращает</dt><dd>строка с описанием всех параметров программы </dd></dl>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_ac63b92a289862e414c968af0f9ec2c57_icgraph.png" border="0" usemap="#aclassUserInterface_ac63b92a289862e414c968af0f9ec2c57_icgraph" alt=""/></div>
+<map name="aclassUserInterface_ac63b92a289862e414c968af0f9ec2c57_icgraph" id="aclassUserInterface_ac63b92a289862e414c968af0f9ec2c57_icgraph">
+<area shape="rect" title="Получить строку справки" alt="" coords="108,5,321,31"/>
+<area shape="rect" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="95,21,60,21,60,15,95,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a545bae4137a6f46662ce74d624e508a9" name="a545bae4137a6f46662ce74d624e508a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a545bae4137a6f46662ce74d624e508a9">&#9670;&#160;</a></span>getParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structParams.html">Params</a> &amp; UserInterface::getParams </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Получить распознанные параметры </p>
+<dl class="section return"><dt>Возвращает</dt><dd>константная ссылка на структуру <a class="el" href="structParams.html">Params</a> </dd></dl>
+
+</div>
+</div>
+<a id="a22f7c8a86e554ec4abeb366828fc2a18" name="a22f7c8a86e554ec4abeb366828fc2a18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22f7c8a86e554ec4abeb366828fc2a18">&#9670;&#160;</a></span>parseArgs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool UserInterface::parseArgs </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>argc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *const *&#160;</td>
+          <td class="paramname"><em>argv</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Разбор параметров командной строки </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">argc</td><td>количество аргументов </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">argv</td><td>массив аргументов </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true — режим вычислений; false — режим справки (-h или нет параметров) </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">po::required_option</td><td>если отсутствует обязательный параметр </td></tr>
+    <tr><td class="paramname">po::unknown_option</td><td>если указан неизвестный параметр </td></tr>
+    <tr><td class="paramname">po::invalid_command_line_syntax</td><td>при некорректном синтаксисе </td></tr>
+    <tr><td class="paramname">std::invalid_argument</td><td>если порт равен 0 </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_a22f7c8a86e554ec4abeb366828fc2a18_icgraph.png" border="0" usemap="#aclassUserInterface_a22f7c8a86e554ec4abeb366828fc2a18_icgraph" alt=""/></div>
+<map name="aclassUserInterface_a22f7c8a86e554ec4abeb366828fc2a18_icgraph" id="aclassUserInterface_a22f7c8a86e554ec4abeb366828fc2a18_icgraph">
+<area shape="rect" title="Разбор параметров командной строки" alt="" coords="108,5,291,31"/>
+<area shape="rect" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a6d8d6d6b6900823be51259efba78b400" name="a6d8d6d6b6900823be51259efba78b400"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d8d6d6b6900823be51259efba78b400">&#9670;&#160;</a></span>run()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void UserInterface::run </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Выполнение вычислений: чтение → сервер → запись </p>
+<p>Вызывается из <a class="el" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627">main()</a> после успешного <a class="el" href="classUserInterface.html#a22f7c8a86e554ec4abeb366828fc2a18" title="Разбор параметров командной строки">parseArgs()</a>. Последовательно создаёт <a class="el" href="classDataReader.html" title="Класс для чтения числовых векторов из двоичного файла">DataReader</a>, <a class="el" href="classAuthenticator.html" title="Класс для формирования сообщения аутентификации">Authenticator</a>, <a class="el" href="classCommunicator.html" title="Класс клиентского TCP-соединения">Communicator</a> и <a class="el" href="classDataWriter.html" title="Класс для записи результатов вычислений в двоичный файл">DataWriter</a>, выполняя полный цикл работы. </p><dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::ios_base::failure</td><td>при ошибках чтения/записи файлов </td></tr>
+    <tr><td class="paramname">std::runtime_error</td><td>при ошибке аутентификации </td></tr>
+    <tr><td class="paramname">std::system_error</td><td>при ошибках сетевого взаимодействия </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_a6d8d6d6b6900823be51259efba78b400_cgraph.png" border="0" usemap="#aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_cgraph" alt=""/></div>
+<map name="aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_cgraph" id="aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_cgraph">
+<area shape="rect" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="5,241,144,267"/>
+<area shape="rect" href="classCommunicator.html#aa635c177ac60586e3a01ab565e185eea" title="Отправить MSG и получить ответ сервера" alt="" coords="198,44,406,69"/>
+<area shape="poly" title=" " alt="" coords="78,240,92,207,116,163,149,117,190,79,200,73,203,77,194,83,153,121,120,166,97,209,83,242"/>
+<area shape="rect" href="classCommunicator.html#a509b79ed420df7fee5697038bdf936a1" title="Создать сокет, привязать свой адрес, установить соединение" alt="" coords="213,167,391,192"/>
+<area shape="poly" title=" " alt="" coords="100,239,142,220,191,201,220,193,221,198,193,206,144,224,102,244"/>
+<area shape="rect" href="classCommunicator.html#aa5279ffb7640a2564924e0f1a7e2cd15" title="Завершить соединение (close)" alt="" coords="204,216,400,241"/>
+<area shape="poly" title=" " alt="" coords="144,244,190,238,191,244,144,249"/>
+<area shape="rect" href="classAuthenticator.html#afa57d5b21c137f9cc39d60f4db3aba9c" title="Собрать MSG = LOGIN || SALT16 || HASH (без терминатора)" alt="" coords="199,265,405,291"/>
+<area shape="poly" title=" " alt="" coords="144,259,185,263,185,268,144,264"/>
+<area shape="rect" href="classAuthenticator.html#abf0bd433eacfb6824d4265bebdcf6190" title="Читать LOGIN:PASSWORD из файла (первая непустая строка)" alt="" coords="192,315,412,340"/>
+<area shape="poly" title=" " alt="" coords="103,264,193,301,222,309,220,314,191,306,101,269"/>
+<area shape="rect" href="classDataReader.html#a4ac7e5c704bef2f3d664f3c51f27f4c7" title="Читать все векторы из файла" alt="" coords="234,364,370,389"/>
+<area shape="poly" title=" " alt="" coords="89,265,132,308,161,331,193,350,222,361,220,366,191,355,158,335,128,311,85,269"/>
+<area shape="rect" href="classCommunicator.html#ae638304950a080fd9c50dfc032f3dd86" title="Передать векторы (шаги 6&#45;8 ТЗ) и собрать результаты (шаг 9)" alt="" coords="199,93,405,119"/>
+<area shape="poly" title=" " alt="" coords="82,239,124,185,155,154,191,128,204,121,207,126,193,132,158,158,128,188,86,243"/>
+<area shape="rect" href="classDataWriter.html#a7047c7a97a1e6c44e1e409ad83c52cc5" title="Записать результаты в файл" alt="" coords="235,413,369,439"/>
+<area shape="poly" title=" " alt="" coords="84,265,124,331,155,368,193,400,223,413,220,418,191,404,152,372,119,334,80,268"/>
+<area shape="rect" href="classCommunicator.html#aa5cff891d559578d964a63c9957005c5" title="Чтение ответа сервера (OK/ERR)" alt="" coords="466,5,662,31"/>
+<area shape="poly" title=" " alt="" coords="388,41,464,30,465,35,389,47"/>
+<area shape="rect" href="classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83" title="Гарантированная отправка size байт" alt="" coords="477,55,651,80"/>
+<area shape="poly" title=" " alt="" coords="406,58,463,61,463,66,406,64"/>
+<area shape="rect" href="classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="716,55,927,80"/>
+<area shape="poly" title=" " alt="" coords="631,28,741,49,740,55,630,33"/>
+<area shape="rect" href="classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="975,55,1145,80"/>
+<area shape="poly" title=" " alt="" coords="662,19,789,26,927,39,988,49,987,55,926,45,788,31,662,24"/>
+<area shape="poly" title=" " alt="" coords="927,65,961,65,961,70,927,70"/>
+<area shape="poly" title=" " alt="" coords="265,168,257,158,261,148,277,142,302,140,334,144,346,153,343,157,332,149,302,145,278,147,265,152,262,158,269,165"/>
+<area shape="rect" href="communicator_8cpp.html#aae2d9870f75348d2bad1d2b37acc9534" title="Контекст для диагностических сообщений" alt="" coords="543,167,585,192"/>
+<area shape="poly" title=" " alt="" coords="391,177,529,177,529,182,391,182"/>
+<area shape="rect" href="classAuthenticator.html#ab31b9ec1a8c276950e7e773bab062867" title="Вычислить HASH = SHA256(salt || PASSWORD) в hex верхнего регистра" alt="" coords="460,241,668,267"/>
+<area shape="poly" title=" " alt="" coords="405,266,446,262,447,267,406,271"/>
+<area shape="rect" href="classAuthenticator.html#aeb0de37f54c3fad7f3c5b5a6a3b09d91" title="Сформировать случайную соль SALT (64 бита) как 16 hex&#45;цифр" alt="" coords="463,291,665,316"/>
+<area shape="poly" title=" " alt="" coords="406,285,450,290,449,295,405,291"/>
+<area shape="poly" title=" " alt="" coords="405,106,644,105,785,99,926,89,986,80,987,85,927,94,785,105,644,110,405,111"/>
+<area shape="poly" title=" " alt="" coords="388,91,464,79,465,85,389,96"/>
+</map>
+</div>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="classUserInterface_a6d8d6d6b6900823be51259efba78b400_icgraph.png" border="0" usemap="#aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_icgraph" alt=""/></div>
+<map name="aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_icgraph" id="aclassUserInterface_a6d8d6d6b6900823be51259efba78b400_icgraph">
+<area shape="rect" title="Выполнение вычислений: чтение → сервер → запись" alt="" coords="108,5,247,31"/>
+<area shape="rect" href="main_8cpp.html#a3c04138a5bfe5d72780bb7e82a18e627" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="a8732adad80804d2e9faab20fb67e982a" name="a8732adad80804d2e9faab20fb67e982a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8732adad80804d2e9faab20fb67e982a">&#9670;&#160;</a></span>desc</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">po::options_description UserInterface::desc</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>описание допустимых параметров для справки </p>
+
+</div>
+</div>
+<a id="ad5078d6d2a0953315f2a03f50fcf91d0" name="ad5078d6d2a0953315f2a03f50fcf91d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5078d6d2a0953315f2a03f50fcf91d0">&#9670;&#160;</a></span>params</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structParams.html">Params</a> UserInterface::params</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>распознанные параметры </p>
+
+</div>
+</div>
+<a id="a1e674eb55d4585aad18a6000bcdccd7f" name="a1e674eb55d4585aad18a6000bcdccd7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e674eb55d4585aad18a6000bcdccd7f">&#9670;&#160;</a></span>vm</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">po::variables_map UserInterface::vm</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ассоциативный массив результатов парсинга </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="interface_8h_source.html">interface.h</a></li>
+<li><a class="el" href="interface_8cpp.html">interface.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="classUserInterface.html">UserInterface</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

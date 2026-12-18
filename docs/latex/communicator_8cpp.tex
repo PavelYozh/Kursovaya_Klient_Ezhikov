@@ -1,0 +1,78 @@
+\doxysection{Файл communicator.\+cpp}
+\hypertarget{communicator_8cpp}{}\label{communicator_8cpp}\index{communicator.cpp@{communicator.cpp}}
+{\ttfamily \#include "{}communicator.\+h"{}}\newline
+{\ttfamily \#include $<$sys/socket.\+h$>$}\newline
+{\ttfamily \#include $<$sys/time.\+h$>$}\newline
+{\ttfamily \#include $<$netinet/in.\+h$>$}\newline
+{\ttfamily \#include $<$arpa/inet.\+h$>$}\newline
+{\ttfamily \#include $<$netdb.\+h$>$}\newline
+{\ttfamily \#include $<$unistd.\+h$>$}\newline
+{\ttfamily \#include $<$cerrno$>$}\newline
+{\ttfamily \#include $<$cstring$>$}\newline
+{\ttfamily \#include $<$memory$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$system\+\_\+error$>$}\newline
+Граф включаемых заголовочных файлов для communicator.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{communicator_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::string \mbox{\hyperlink{communicator_8cpp_aae2d9870f75348d2bad1d2b37acc9534}{ctx}} (const char \texorpdfstring{$\ast$}{*}fn, const std\+::string \&a, uint16\+\_\+t p)
+\begin{DoxyCompactList}\small\item\em Контекст для диагностических сообщений \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Переменные}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr long \mbox{\hyperlink{communicator_8cpp_a4575246a70674f57999b229f4430d2c7}{TIMEOUT\+\_\+\+SEC}} = 180
+\begin{DoxyCompactList}\small\item\em аймаут приёма 3 минуты \end{DoxyCompactList}\item 
+static constexpr size\+\_\+t \mbox{\hyperlink{communicator_8cpp_acd74c23f5fd7623d0cba51c3b2a0206e}{SALT\+\_\+\+HASH\+\_\+\+LEN\+\_\+\+MIN}} = 16 + 64
+\begin{DoxyCompactList}\small\item\em минимальная длина MSG (SALT16+\+HASH) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Функции}
+\Hypertarget{communicator_8cpp_aae2d9870f75348d2bad1d2b37acc9534}\label{communicator_8cpp_aae2d9870f75348d2bad1d2b37acc9534} 
+\index{communicator.cpp@{communicator.cpp}!ctx@{ctx}}
+\index{ctx@{ctx}!communicator.cpp@{communicator.cpp}}
+\doxysubsubsection{\texorpdfstring{ctx()}{ctx()}}
+{\footnotesize\ttfamily static std\+::string ctx (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{fn,  }\item[{const std\+::string \&}]{a,  }\item[{uint16\+\_\+t}]{p }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Контекст для диагностических сообщений 
+
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{communicator_8cpp_aae2d9870f75348d2bad1d2b37acc9534_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Переменные}
+\Hypertarget{communicator_8cpp_acd74c23f5fd7623d0cba51c3b2a0206e}\label{communicator_8cpp_acd74c23f5fd7623d0cba51c3b2a0206e} 
+\index{communicator.cpp@{communicator.cpp}!SALT\_HASH\_LEN\_MIN@{SALT\_HASH\_LEN\_MIN}}
+\index{SALT\_HASH\_LEN\_MIN@{SALT\_HASH\_LEN\_MIN}!communicator.cpp@{communicator.cpp}}
+\doxysubsubsection{\texorpdfstring{SALT\_HASH\_LEN\_MIN}{SALT\_HASH\_LEN\_MIN}}
+{\footnotesize\ttfamily constexpr size\+\_\+t SALT\+\_\+\+HASH\+\_\+\+LEN\+\_\+\+MIN = 16 + 64\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+минимальная длина MSG (SALT16+\+HASH) 
+
+\Hypertarget{communicator_8cpp_a4575246a70674f57999b229f4430d2c7}\label{communicator_8cpp_a4575246a70674f57999b229f4430d2c7} 
+\index{communicator.cpp@{communicator.cpp}!TIMEOUT\_SEC@{TIMEOUT\_SEC}}
+\index{TIMEOUT\_SEC@{TIMEOUT\_SEC}!communicator.cpp@{communicator.cpp}}
+\doxysubsubsection{\texorpdfstring{TIMEOUT\_SEC}{TIMEOUT\_SEC}}
+{\footnotesize\ttfamily constexpr long TIMEOUT\+\_\+\+SEC = 180\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+аймаут приёма 3 минуты 
+

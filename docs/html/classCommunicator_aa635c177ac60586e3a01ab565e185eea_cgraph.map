@@ -1,0 +1,12 @@
+<map id="Communicator::authenticate" name="Communicator::authenticate">
+<area shape="rect" id="Node000001" title="Отправить MSG и получить ответ сервера" alt="" coords="5,56,213,81"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#aa5cff891d559578d964a63c9957005c5" title="Чтение ответа сервера (OK/ERR)" alt="" coords="261,31,457,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,55,248,52,248,57,214,61"/>
+<area shape="rect" id="Node000005" href="$classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83" title="Гарантированная отправка size байт" alt="" coords="272,80,447,105"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="214,76,259,80,258,86,213,81"/>
+<area shape="rect" id="Node000003" href="$classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="505,5,716,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="457,31,491,27,492,33,458,36"/>
+<area shape="rect" id="Node000004" href="$classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="764,31,935,56"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="458,41,750,41,750,46,458,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="716,27,751,30,750,35,716,32"/>
+</map>

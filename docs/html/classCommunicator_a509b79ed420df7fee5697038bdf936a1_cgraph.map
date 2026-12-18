@@ -1,0 +1,6 @@
+<map id="Communicator::connect" name="Communicator::connect">
+<area shape="rect" id="Node000001" title="Создать сокет, привязать свой адрес, установить соединение" alt="" coords="5,29,183,55"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="67,31,62,21,65,11,76,5,94,3,116,6,125,15,121,19,113,11,94,8,78,10,69,15,67,20,72,28"/>
+<area shape="rect" id="Node000002" href="$communicator_8cpp.html#aae2d9870f75348d2bad1d2b37acc9534" title="Контекст для диагностических сообщений" alt="" coords="231,29,273,55"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="183,39,217,39,217,45,183,45"/>
+</map>

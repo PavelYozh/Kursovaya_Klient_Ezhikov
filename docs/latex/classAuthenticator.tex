@@ -1,0 +1,250 @@
+\doxysection{Класс Authenticator}
+\hypertarget{classAuthenticator}{}\label{classAuthenticator}\index{Authenticator@{Authenticator}}
+
+
+Класс для формирования сообщения аутентификации  
+
+
+
+
+{\ttfamily \#include $<$authenticator.\+h$>$}
+
+
+
+Граф связей класса Authenticator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classAuthenticator__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAuthenticator_acbb3a2c60f81374a7dbe95a54e6cde22}{Authenticator}} (const std\+::string \&\mbox{\hyperlink{classAuthenticator_a0b209198faa6249f8674e61592e0deda}{auth\+File}})
+\begin{DoxyCompactList}\small\item\em Конструктор класса \doxylink{classAuthenticator}{Authenticator}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190}{load\+Credentials}} ()
+\begin{DoxyCompactList}\small\item\em Читать LOGIN\+:PASSWORD из файла (первая непустая строка) \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_aeb0de37f54c3fad7f3c5b5a6a3b09d91}{generate\+Salt}} ()
+\begin{DoxyCompactList}\small\item\em Сформировать случайную соль SALT (64 бита) как 16 hex-\/цифр \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_ab31b9ec1a8c276950e7e773bab062867}{compute\+Hash}} (const std\+::string \&salt) const
+\begin{DoxyCompactList}\small\item\em Вычислить HASH = SHA256(salt \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} PASSWORD) в hex верхнего регистра \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c}{form\+Message}} ()
+\begin{DoxyCompactList}\small\item\em Собрать MSG = LOGIN \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} SALT16 \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} HASH (без терминатора) \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classAuthenticator_a4f120de2a622ef93266ea7c42fa07722}{get\+Login}} () const
+\begin{DoxyCompactList}\small\item\em Получить логин (для модульных тестов) \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classAuthenticator_a325cbd0530b3c3997f8a24d4f411c697}{get\+Salt}} () const
+\begin{DoxyCompactList}\small\item\em Получить соль последней сессии (для модульных тестов) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_a114763003dd461fdfa36d70982091914}{login}}
+\begin{DoxyCompactList}\small\item\em логин клиента \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_a8539f053023cca3a3e77bf2740210bc8}{password}}
+\begin{DoxyCompactList}\small\item\em пароль клиента (секрет) \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_a0b209198faa6249f8674e61592e0deda}{auth\+File}}
+\begin{DoxyCompactList}\small\item\em имя файла LOGIN\+:PASSWORD \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_a83898489df8b3df350778600108eaff3}{salt16}}
+\begin{DoxyCompactList}\small\item\em соль\+: 16 hex-\/цифр = 64 бита \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для формирования сообщения аутентификации 
+
+Читает учётные данные из файла, генерирует случайную соль, вычисляет хеш SHA-\/256 и формирует итоговое сообщение MSG. Использует библиотеку Crypto++ для генерации ПСП и хеширования. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classAuthenticator_acbb3a2c60f81374a7dbe95a54e6cde22}\label{classAuthenticator_acbb3a2c60f81374a7dbe95a54e6cde22} 
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{Authenticator()}{Authenticator()}}
+{\footnotesize\ttfamily Authenticator\+::\+Authenticator (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{auth\+File }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \doxylink{classAuthenticator}{Authenticator}. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em auth\+File} & путь к файлу учётных данных \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classAuthenticator_ab31b9ec1a8c276950e7e773bab062867}\label{classAuthenticator_ab31b9ec1a8c276950e7e773bab062867} 
+\index{Authenticator@{Authenticator}!computeHash@{computeHash}}
+\index{computeHash@{computeHash}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{computeHash()}{computeHash()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::compute\+Hash (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{salt }\end{DoxyParamCaption}) const}
+
+
+
+Вычислить HASH = SHA256(salt \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} PASSWORD) в hex верхнего регистра 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em salt} & соль в виде 16-\/символьной hex-\/строки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+хеш SHA-\/256 в виде 64-\/символьной hex-\/строки \mbox{[}0-\/9A-\/F\mbox{]} 
+\end{DoxyReturn}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAuthenticator_ab31b9ec1a8c276950e7e773bab062867_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c}\label{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c} 
+\index{Authenticator@{Authenticator}!formMessage@{formMessage}}
+\index{formMessage@{formMessage}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{formMessage()}{formMessage()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::form\+Message (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Собрать MSG = LOGIN \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} SALT16 \texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|} HASH (без терминатора) 
+
+\begin{DoxyReturn}{Возвращает}
+полное сообщение аутентификации 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::logic\+\_\+error} & если учётные данные не загружены (не был вызван \doxylink{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190}{load\+Credentials()}) \\
+\hline
+\end{DoxyExceptions}
+Граф вызовов\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c_cgraph}
+\end{center}
+\end{figure}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classAuthenticator_aeb0de37f54c3fad7f3c5b5a6a3b09d91}\label{classAuthenticator_aeb0de37f54c3fad7f3c5b5a6a3b09d91} 
+\index{Authenticator@{Authenticator}!generateSalt@{generateSalt}}
+\index{generateSalt@{generateSalt}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{generateSalt()}{generateSalt()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::generate\+Salt (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Сформировать случайную соль SALT (64 бита) как 16 hex-\/цифр 
+
+\begin{DoxyReturn}{Возвращает}
+строка из 16 шестнадцатеричных цифр \mbox{[}0-\/9A-\/F\mbox{]} с дополнением нулями слева
+\end{DoxyReturn}
+Использует генератор ПСП Crypto\+PP\+::\+Auto\+Seeded\+Random\+Pool Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAuthenticator_aeb0de37f54c3fad7f3c5b5a6a3b09d91_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classAuthenticator_a4f120de2a622ef93266ea7c42fa07722}\label{classAuthenticator_a4f120de2a622ef93266ea7c42fa07722} 
+\index{Authenticator@{Authenticator}!getLogin@{getLogin}}
+\index{getLogin@{getLogin}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{getLogin()}{getLogin()}}
+{\footnotesize\ttfamily const std\+::string \& Authenticator\+::get\+Login (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить логин (для модульных тестов) 
+
+\Hypertarget{classAuthenticator_a325cbd0530b3c3997f8a24d4f411c697}\label{classAuthenticator_a325cbd0530b3c3997f8a24d4f411c697} 
+\index{Authenticator@{Authenticator}!getSalt@{getSalt}}
+\index{getSalt@{getSalt}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{getSalt()}{getSalt()}}
+{\footnotesize\ttfamily const std\+::string \& Authenticator\+::get\+Salt (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Получить соль последней сессии (для модульных тестов) 
+
+\Hypertarget{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190}\label{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190} 
+\index{Authenticator@{Authenticator}!loadCredentials@{loadCredentials}}
+\index{loadCredentials@{loadCredentials}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{loadCredentials()}{loadCredentials()}}
+{\footnotesize\ttfamily void Authenticator\+::load\+Credentials (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Читать LOGIN\+:PASSWORD из файла (первая непустая строка) 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::ios\+\_\+base\+::failure} & если файл не удалось открыть \\
+\hline
+{\em std\+::runtime\+\_\+error} & если формат файла нарушен или файл пуст \\
+\hline
+\end{DoxyExceptions}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classAuthenticator_a0b209198faa6249f8674e61592e0deda}\label{classAuthenticator_a0b209198faa6249f8674e61592e0deda} 
+\index{Authenticator@{Authenticator}!authFile@{authFile}}
+\index{authFile@{authFile}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{authFile}{authFile}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::auth\+File\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+имя файла LOGIN\+:PASSWORD 
+
+\Hypertarget{classAuthenticator_a114763003dd461fdfa36d70982091914}\label{classAuthenticator_a114763003dd461fdfa36d70982091914} 
+\index{Authenticator@{Authenticator}!login@{login}}
+\index{login@{login}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{login}{login}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::login\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+логин клиента 
+
+\Hypertarget{classAuthenticator_a8539f053023cca3a3e77bf2740210bc8}\label{classAuthenticator_a8539f053023cca3a3e77bf2740210bc8} 
+\index{Authenticator@{Authenticator}!password@{password}}
+\index{password@{password}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::password\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+пароль клиента (секрет) 
+
+\Hypertarget{classAuthenticator_a83898489df8b3df350778600108eaff3}\label{classAuthenticator_a83898489df8b3df350778600108eaff3} 
+\index{Authenticator@{Authenticator}!salt16@{salt16}}
+\index{salt16@{salt16}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{salt16}{salt16}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::salt16\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+соль\+: 16 hex-\/цифр = 64 бита 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{authenticator_8h}{authenticator.\+h}}\item 
+\mbox{\hyperlink{authenticator_8cpp}{authenticator.\+cpp}}\end{DoxyCompactItemize}

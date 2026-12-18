@@ -1,0 +1,5 @@
+<map id="Communicator::receiveData" name="Communicator::receiveData">
+<area shape="rect" id="Node000001" title="Низкоуровневый приём" alt="" coords="5,5,211,31"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="259,5,429,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,15,245,15,245,21,211,21"/>
+</map>

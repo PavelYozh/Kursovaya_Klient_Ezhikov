@@ -1,0 +1,5 @@
+<map id="UserInterface::defaultAuthFile" name="UserInterface::defaultAuthFile">
+<area shape="rect" id="Node000001" title="Получить путь к файлу учётных данных по умолчанию" alt="" coords="260,5,477,31"/>
+<area shape="rect" id="Node000002" href="$classUserInterface.html#ae6fb70370701b3bd6120e923df9705b0" title="Конструктор класса UserInterface." alt="" coords="5,5,212,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,21,212,21,212,15,246,15"/>
+</map>

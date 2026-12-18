@@ -1,0 +1,50 @@
+\doxysection{Файл authenticator.\+cpp}
+\hypertarget{authenticator_8cpp}{}\label{authenticator_8cpp}\index{authenticator.cpp@{authenticator.cpp}}
+{\ttfamily \#include "{}authenticator.\+h"{}}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$iomanip$>$}\newline
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$cstdint$>$}\newline
+{\ttfamily \#include $<$cryptopp/osrng.\+h$>$}\newline
+{\ttfamily \#include $<$cryptopp/sha.\+h$>$}\newline
+{\ttfamily \#include $<$cryptopp/hex.\+h$>$}\newline
+{\ttfamily \#include $<$cryptopp/filters.\+h$>$}\newline
+Граф включаемых заголовочных файлов для authenticator.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{authenticator_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Переменные}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr size\+\_\+t \mbox{\hyperlink{authenticator_8cpp_a24bf64281591496fa349b3ecdc0ef918}{SALT\+\_\+\+HEX\+\_\+\+LEN}} = 16
+\begin{DoxyCompactList}\small\item\em 16 hex-\/цифр = 64 бита \end{DoxyCompactList}\item 
+static constexpr size\+\_\+t \mbox{\hyperlink{authenticator_8cpp_a1b34de9b932bdecddaa4620a7038efb2}{HASH\+\_\+\+HEX\+\_\+\+LEN}} = 64
+\begin{DoxyCompactList}\small\item\em SHA-\/256\+: 32 байта = 64 hex-\/цифры \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Переменные}
+\Hypertarget{authenticator_8cpp_a1b34de9b932bdecddaa4620a7038efb2}\label{authenticator_8cpp_a1b34de9b932bdecddaa4620a7038efb2} 
+\index{authenticator.cpp@{authenticator.cpp}!HASH\_HEX\_LEN@{HASH\_HEX\_LEN}}
+\index{HASH\_HEX\_LEN@{HASH\_HEX\_LEN}!authenticator.cpp@{authenticator.cpp}}
+\doxysubsubsection{\texorpdfstring{HASH\_HEX\_LEN}{HASH\_HEX\_LEN}}
+{\footnotesize\ttfamily constexpr size\+\_\+t HASH\+\_\+\+HEX\+\_\+\+LEN = 64\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+SHA-\/256\+: 32 байта = 64 hex-\/цифры 
+
+\Hypertarget{authenticator_8cpp_a24bf64281591496fa349b3ecdc0ef918}\label{authenticator_8cpp_a24bf64281591496fa349b3ecdc0ef918} 
+\index{authenticator.cpp@{authenticator.cpp}!SALT\_HEX\_LEN@{SALT\_HEX\_LEN}}
+\index{SALT\_HEX\_LEN@{SALT\_HEX\_LEN}!authenticator.cpp@{authenticator.cpp}}
+\doxysubsubsection{\texorpdfstring{SALT\_HEX\_LEN}{SALT\_HEX\_LEN}}
+{\footnotesize\ttfamily constexpr size\+\_\+t SALT\+\_\+\+HEX\+\_\+\+LEN = 16\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+16 hex-\/цифр = 64 бита 
+

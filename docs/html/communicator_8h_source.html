@@ -1,0 +1,173 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vclient: Исходный файл communicator.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vclient<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Сетевой клиент клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('communicator_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">communicator.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="communicator_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;cstddef&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="datareader_8h.html">datareader.h</a>&quot;</span>   <span class="comment">// BinaryData</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classCommunicator.html">   29</a></span><span class="keyword">class </span><a class="code hl_class" href="classCommunicator.html">Communicator</a> {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classCommunicator.html#a3cf8d1c3106ff7355bef3592de57d9d7">   31</a></span>    std::string <a class="code hl_variable" href="classCommunicator.html#a3cf8d1c3106ff7355bef3592de57d9d7">serverAddress</a>;  </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classCommunicator.html#a8edba811f1a2824a785b99edb53079e8">   32</a></span>    uint16_t    <a class="code hl_variable" href="classCommunicator.html#a8edba811f1a2824a785b99edb53079e8">serverPort</a>;     </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classCommunicator.html#a4286b8f26692edf51e4b650226a1b2f0">   33</a></span>    <span class="keywordtype">int</span>         <a class="code hl_variable" href="classCommunicator.html#a4286b8f26692edf51e4b650226a1b2f0">socket_fd</a> = -1; </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83">sendAll</a>(<span class="keyword">const</span> <span class="keywordtype">void</span>* buf, <span class="keywordtype">size_t</span> size);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb">recvAll</a>(<span class="keywordtype">void</span>* buf, <span class="keywordtype">size_t</span> size);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    std::string <a class="code hl_function" href="classCommunicator.html#aa5cff891d559578d964a63c9957005c5">readStatus</a>();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58">drainLineEnd</a>();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    <a class="code hl_class" href="classCommunicator.html">Communicator</a>(<span class="keyword">const</span> std::string&amp; addr, uint16_t port);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_function" href="classCommunicator.html#a4ced5362bf7438924f8d7f1b0c5ec391">~Communicator</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classCommunicator.html#a585580a6c3cc56967ad48afd6e17c4d0">   55</a></span>    <a class="code hl_function" href="classCommunicator.html#a585580a6c3cc56967ad48afd6e17c4d0">Communicator</a>(<span class="keyword">const</span> <a class="code hl_class" href="classCommunicator.html">Communicator</a>&amp;)            = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classCommunicator.html#a341b29af403df9095ba3fa3333270e12">   56</a></span>    <a class="code hl_class" href="classCommunicator.html">Communicator</a>&amp; <a class="code hl_function" href="classCommunicator.html#a341b29af403df9095ba3fa3333270e12">operator=</a>(<span class="keyword">const</span> <a class="code hl_class" href="classCommunicator.html">Communicator</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a509b79ed420df7fee5697038bdf936a1">connect</a>();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#aa5279ffb7640a2564924e0f1a7e2cd15">disconnect</a>();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#aa635c177ac60586e3a01ab565e185eea">authenticate</a>(<span class="keyword">const</span> std::string&amp; msg);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a7c7c5885615c1923c3d429b3fbeb0854">sendData</a>(<span class="keyword">const</span> <span class="keywordtype">void</span>* buffer, <span class="keywordtype">size_t</span> size);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCommunicator.html#a41d5197b479029e76b19f22f572caa08">receiveData</a>(<span class="keywordtype">void</span>* buffer, <span class="keywordtype">size_t</span> size);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    std::vector&lt;float&gt; <a class="code hl_function" href="classCommunicator.html#ae638304950a080fd9c50dfc032f3dd86">sendVectors</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="datareader_8h.html#ac703359fb5d0a637fc805c8568402ac8">BinaryData</a>&amp; data);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classCommunicator.html#a3c1c7c22eca84e624d1a1f3862f14ec1">   95</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classCommunicator.html#a3c1c7c22eca84e624d1a1f3862f14ec1">getSocket</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classCommunicator.html#a4286b8f26692edf51e4b650226a1b2f0">socket_fd</a>; }</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>};</div>
+</div>
+<div class="ttc" id="aclassCommunicator_html"><div class="ttname"><a href="classCommunicator.html">Communicator</a></div><div class="ttdoc">Класс клиентского TCP-соединения</div><div class="ttdef"><b>Definition</b> communicator.h:29</div></div>
+<div class="ttc" id="aclassCommunicator_html_a1130d6503f8abf1cd44c076065b06b58"><div class="ttname"><a href="classCommunicator.html#a1130d6503f8abf1cd44c076065b06b58">Communicator::drainLineEnd</a></div><div class="ttdeci">void drainLineEnd()</div><div class="ttdoc">Неблокирующий дренаж терминатора строки (\r )</div><div class="ttdef"><b>Definition</b> communicator.cpp:125</div></div>
+<div class="ttc" id="aclassCommunicator_html_a341b29af403df9095ba3fa3333270e12"><div class="ttname"><a href="classCommunicator.html#a341b29af403df9095ba3fa3333270e12">Communicator::operator=</a></div><div class="ttdeci">Communicator &amp; operator=(const Communicator &amp;)=delete</div></div>
+<div class="ttc" id="aclassCommunicator_html_a3c1c7c22eca84e624d1a1f3862f14ec1"><div class="ttname"><a href="classCommunicator.html#a3c1c7c22eca84e624d1a1f3862f14ec1">Communicator::getSocket</a></div><div class="ttdeci">int getSocket() const</div><div class="ttdoc">Получить дескриптор сокета (для модульных тестов)</div><div class="ttdef"><b>Definition</b> communicator.h:95</div></div>
+<div class="ttc" id="aclassCommunicator_html_a3cf8d1c3106ff7355bef3592de57d9d7"><div class="ttname"><a href="classCommunicator.html#a3cf8d1c3106ff7355bef3592de57d9d7">Communicator::serverAddress</a></div><div class="ttdeci">std::string serverAddress</div><div class="ttdoc">адрес сервера</div><div class="ttdef"><b>Definition</b> communicator.h:31</div></div>
+<div class="ttc" id="aclassCommunicator_html_a41d5197b479029e76b19f22f572caa08"><div class="ttname"><a href="classCommunicator.html#a41d5197b479029e76b19f22f572caa08">Communicator::receiveData</a></div><div class="ttdeci">void receiveData(void *buffer, size_t size)</div><div class="ttdoc">Низкоуровневый приём</div><div class="ttdef"><b>Definition</b> communicator.cpp:151</div></div>
+<div class="ttc" id="aclassCommunicator_html_a4286b8f26692edf51e4b650226a1b2f0"><div class="ttname"><a href="classCommunicator.html#a4286b8f26692edf51e4b650226a1b2f0">Communicator::socket_fd</a></div><div class="ttdeci">int socket_fd</div><div class="ttdoc">дескриптор сокета</div><div class="ttdef"><b>Definition</b> communicator.h:33</div></div>
+<div class="ttc" id="aclassCommunicator_html_a4ced5362bf7438924f8d7f1b0c5ec391"><div class="ttname"><a href="classCommunicator.html#a4ced5362bf7438924f8d7f1b0c5ec391">Communicator::~Communicator</a></div><div class="ttdeci">~Communicator()</div><div class="ttdoc">Деструктор — закрывает сокет, если соединение открыто</div><div class="ttdef"><b>Definition</b> communicator.cpp:25</div></div>
+<div class="ttc" id="aclassCommunicator_html_a509b79ed420df7fee5697038bdf936a1"><div class="ttname"><a href="classCommunicator.html#a509b79ed420df7fee5697038bdf936a1">Communicator::connect</a></div><div class="ttdeci">void connect()</div><div class="ttdoc">Создать сокет, привязать свой адрес, установить соединение</div><div class="ttdef"><b>Definition</b> communicator.cpp:29</div></div>
+<div class="ttc" id="aclassCommunicator_html_a585580a6c3cc56967ad48afd6e17c4d0"><div class="ttname"><a href="classCommunicator.html#a585580a6c3cc56967ad48afd6e17c4d0">Communicator::Communicator</a></div><div class="ttdeci">Communicator(const Communicator &amp;)=delete</div></div>
+<div class="ttc" id="aclassCommunicator_html_a73043e086708d8fbf82fd2197adc02fb"><div class="ttname"><a href="classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb">Communicator::recvAll</a></div><div class="ttdeci">void recvAll(void *buf, size_t size)</div><div class="ttdoc">Гарантированный приём size байт</div><div class="ttdef"><b>Definition</b> communicator.cpp:106</div></div>
+<div class="ttc" id="aclassCommunicator_html_a7c7c5885615c1923c3d429b3fbeb0854"><div class="ttname"><a href="classCommunicator.html#a7c7c5885615c1923c3d429b3fbeb0854">Communicator::sendData</a></div><div class="ttdeci">void sendData(const void *buffer, size_t size)</div><div class="ttdoc">Низкоуровневая отправка</div><div class="ttdef"><b>Definition</b> communicator.cpp:150</div></div>
+<div class="ttc" id="aclassCommunicator_html_a8edba811f1a2824a785b99edb53079e8"><div class="ttname"><a href="classCommunicator.html#a8edba811f1a2824a785b99edb53079e8">Communicator::serverPort</a></div><div class="ttdeci">uint16_t serverPort</div><div class="ttdoc">порт сервера</div><div class="ttdef"><b>Definition</b> communicator.h:32</div></div>
+<div class="ttc" id="aclassCommunicator_html_a95d6a50d9e060384c93067e73a9f1f83"><div class="ttname"><a href="classCommunicator.html#a95d6a50d9e060384c93067e73a9f1f83">Communicator::sendAll</a></div><div class="ttdeci">void sendAll(const void *buf, size_t size)</div><div class="ttdoc">Гарантированная отправка size байт</div><div class="ttdef"><b>Definition</b> communicator.cpp:86</div></div>
+<div class="ttc" id="aclassCommunicator_html_aa5279ffb7640a2564924e0f1a7e2cd15"><div class="ttname"><a href="classCommunicator.html#aa5279ffb7640a2564924e0f1a7e2cd15">Communicator::disconnect</a></div><div class="ttdeci">void disconnect()</div><div class="ttdoc">Завершить соединение (close)</div><div class="ttdef"><b>Definition</b> communicator.cpp:76</div></div>
+<div class="ttc" id="aclassCommunicator_html_aa5cff891d559578d964a63c9957005c5"><div class="ttname"><a href="classCommunicator.html#aa5cff891d559578d964a63c9957005c5">Communicator::readStatus</a></div><div class="ttdeci">std::string readStatus()</div><div class="ttdoc">Чтение ответа сервера (OK/ERR)</div><div class="ttdef"><b>Definition</b> communicator.cpp:140</div></div>
+<div class="ttc" id="aclassCommunicator_html_aa635c177ac60586e3a01ab565e185eea"><div class="ttname"><a href="classCommunicator.html#aa635c177ac60586e3a01ab565e185eea">Communicator::authenticate</a></div><div class="ttdeci">void authenticate(const std::string &amp;msg)</div><div class="ttdoc">Отправить MSG и получить ответ сервера</div><div class="ttdef"><b>Definition</b> communicator.cpp:153</div></div>
+<div class="ttc" id="aclassCommunicator_html_ae638304950a080fd9c50dfc032f3dd86"><div class="ttname"><a href="classCommunicator.html#ae638304950a080fd9c50dfc032f3dd86">Communicator::sendVectors</a></div><div class="ttdeci">std::vector&lt; float &gt; sendVectors(const BinaryData &amp;data)</div><div class="ttdoc">Передать векторы (шаги 6-8 ТЗ) и собрать результаты (шаг 9)</div><div class="ttdef"><b>Definition</b> communicator.cpp:168</div></div>
+<div class="ttc" id="adatareader_8h_html"><div class="ttname"><a href="datareader_8h.html">datareader.h</a></div><div class="ttdoc">Модуль чтения числовых векторов из двоичного файла</div></div>
+<div class="ttc" id="adatareader_8h_html_ac703359fb5d0a637fc805c8568402ac8"><div class="ttname"><a href="datareader_8h.html#ac703359fb5d0a637fc805c8568402ac8">BinaryData</a></div><div class="ttdeci">std::vector&lt; std::vector&lt; float &gt; &gt; BinaryData</div><div class="ttdoc">Тип данных: набор числовых векторов</div><div class="ttdef"><b>Definition</b> datareader.h:20</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="communicator_8h.html">communicator.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

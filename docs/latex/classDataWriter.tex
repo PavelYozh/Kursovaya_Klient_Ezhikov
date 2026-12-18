@@ -1,0 +1,106 @@
+\doxysection{Класс Data\+Writer}
+\hypertarget{classDataWriter}{}\label{classDataWriter}\index{DataWriter@{DataWriter}}
+
+
+Класс для записи результатов вычислений в двоичный файл  
+
+
+
+
+{\ttfamily \#include $<$datawriter.\+h$>$}
+
+
+
+Граф связей класса Data\+Writer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classDataWriter__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDataWriter_a157babe05fd5fed5c4d6c7b495f64b59}{Data\+Writer}} (const std\+::string \&\mbox{\hyperlink{classDataWriter_af61ec6e317ad64d92f13a92a92da2d99}{file\+Name}})
+\begin{DoxyCompactList}\small\item\em Конструктор \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDataWriter_a7047c7a97a1e6c44e1e409ad83c52cc5}{write}} (const std\+::vector$<$ float $>$ \&data)
+\begin{DoxyCompactList}\small\item\em Записать результаты в файл \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classDataWriter_af61ec6e317ad64d92f13a92a92da2d99}{file\+Name}}
+\begin{DoxyCompactList}\small\item\em имя записываемого файла \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для записи результатов вычислений в двоичный файл 
+
+Записывает вектор float-\/результатов в бинарный файл. При ошибках открытия или записи возбуждает std\+::ios\+\_\+base\+::failure. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classDataWriter_a157babe05fd5fed5c4d6c7b495f64b59}\label{classDataWriter_a157babe05fd5fed5c4d6c7b495f64b59} 
+\index{DataWriter@{DataWriter}!DataWriter@{DataWriter}}
+\index{DataWriter@{DataWriter}!DataWriter@{DataWriter}}
+\doxysubsubsection{\texorpdfstring{DataWriter()}{DataWriter()}}
+{\footnotesize\ttfamily Data\+Writer\+::\+Data\+Writer (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em file\+Name} & путь к файлу результатов \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classDataWriter_a7047c7a97a1e6c44e1e409ad83c52cc5}\label{classDataWriter_a7047c7a97a1e6c44e1e409ad83c52cc5} 
+\index{DataWriter@{DataWriter}!write@{write}}
+\index{write@{write}!DataWriter@{DataWriter}}
+\doxysubsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily void Data\+Writer\+::write (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ float $>$ \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Записать результаты в файл 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em data} & вектор результатов (float) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::ios\+\_\+base\+::failure} & при ошибке открытия или записи \\
+\hline
+\end{DoxyExceptions}
+Граф вызова функции\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classDataWriter_a7047c7a97a1e6c44e1e409ad83c52cc5_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classDataWriter_af61ec6e317ad64d92f13a92a92da2d99}\label{classDataWriter_af61ec6e317ad64d92f13a92a92da2d99} 
+\index{DataWriter@{DataWriter}!fileName@{fileName}}
+\index{fileName@{fileName}!DataWriter@{DataWriter}}
+\doxysubsubsection{\texorpdfstring{fileName}{fileName}}
+{\footnotesize\ttfamily std\+::string Data\+Writer\+::file\+Name\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+имя записываемого файла 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{datawriter_8h}{datawriter.\+h}}\item 
+\mbox{\hyperlink{datawriter_8cpp}{datawriter.\+cpp}}\end{DoxyCompactItemize}

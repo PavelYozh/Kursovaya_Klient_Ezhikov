@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vclient: Исходный файл authenticator.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vclient<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Сетевой клиент клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('authenticator_8h_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">authenticator.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="authenticator_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classAuthenticator.html">   27</a></span><span class="keyword">class </span><a class="code hl_class" href="classAuthenticator.html">Authenticator</a> {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a114763003dd461fdfa36d70982091914">   29</a></span>    std::string <a class="code hl_variable" href="classAuthenticator.html#a114763003dd461fdfa36d70982091914">login</a>;     </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a8539f053023cca3a3e77bf2740210bc8">   30</a></span>    std::string <a class="code hl_variable" href="classAuthenticator.html#a8539f053023cca3a3e77bf2740210bc8">password</a>;  </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a0b209198faa6249f8674e61592e0deda">   31</a></span>    std::string <a class="code hl_variable" href="classAuthenticator.html#a0b209198faa6249f8674e61592e0deda">authFile</a>;  </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a83898489df8b3df350778600108eaff3">   32</a></span>    std::string <a class="code hl_variable" href="classAuthenticator.html#a83898489df8b3df350778600108eaff3">salt16</a>;    </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">explicit</span> <a class="code hl_class" href="classAuthenticator.html">Authenticator</a>(<span class="keyword">const</span> std::string&amp; <a class="code hl_variable" href="classAuthenticator.html#a0b209198faa6249f8674e61592e0deda">authFile</a>);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classAuthenticator.html#abf0bd433eacfb6824d4265bebdcf6190">loadCredentials</a>();</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    std::string <a class="code hl_function" href="classAuthenticator.html#aeb0de37f54c3fad7f3c5b5a6a3b09d91">generateSalt</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    std::string <a class="code hl_function" href="classAuthenticator.html#ab31b9ec1a8c276950e7e773bab062867">computeHash</a>(<span class="keyword">const</span> std::string&amp; salt) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    std::string <a class="code hl_function" href="classAuthenticator.html#afa57d5b21c137f9cc39d60f4db3aba9c">formMessage</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a4f120de2a622ef93266ea7c42fa07722">   71</a></span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classAuthenticator.html#a4f120de2a622ef93266ea7c42fa07722">getLogin</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classAuthenticator.html#a114763003dd461fdfa36d70982091914">login</a>; }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classAuthenticator.html#a325cbd0530b3c3997f8a24d4f411c697">   74</a></span>    <span class="keyword">const</span> std::string&amp; <a class="code hl_function" href="classAuthenticator.html#a325cbd0530b3c3997f8a24d4f411c697">getSalt</a>()<span class="keyword">  const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classAuthenticator.html#a83898489df8b3df350778600108eaff3">salt16</a>; }</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>};</div>
+</div>
+<div class="ttc" id="aclassAuthenticator_html"><div class="ttname"><a href="classAuthenticator.html">Authenticator</a></div><div class="ttdoc">Класс для формирования сообщения аутентификации</div><div class="ttdef"><b>Definition</b> authenticator.h:27</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a0b209198faa6249f8674e61592e0deda"><div class="ttname"><a href="classAuthenticator.html#a0b209198faa6249f8674e61592e0deda">Authenticator::authFile</a></div><div class="ttdeci">std::string authFile</div><div class="ttdoc">имя файла LOGIN:PASSWORD</div><div class="ttdef"><b>Definition</b> authenticator.h:31</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a114763003dd461fdfa36d70982091914"><div class="ttname"><a href="classAuthenticator.html#a114763003dd461fdfa36d70982091914">Authenticator::login</a></div><div class="ttdeci">std::string login</div><div class="ttdoc">логин клиента</div><div class="ttdef"><b>Definition</b> authenticator.h:29</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a325cbd0530b3c3997f8a24d4f411c697"><div class="ttname"><a href="classAuthenticator.html#a325cbd0530b3c3997f8a24d4f411c697">Authenticator::getSalt</a></div><div class="ttdeci">const std::string &amp; getSalt() const</div><div class="ttdoc">Получить соль последней сессии (для модульных тестов)</div><div class="ttdef"><b>Definition</b> authenticator.h:74</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a4f120de2a622ef93266ea7c42fa07722"><div class="ttname"><a href="classAuthenticator.html#a4f120de2a622ef93266ea7c42fa07722">Authenticator::getLogin</a></div><div class="ttdeci">const std::string &amp; getLogin() const</div><div class="ttdoc">Получить логин (для модульных тестов)</div><div class="ttdef"><b>Definition</b> authenticator.h:71</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a83898489df8b3df350778600108eaff3"><div class="ttname"><a href="classAuthenticator.html#a83898489df8b3df350778600108eaff3">Authenticator::salt16</a></div><div class="ttdeci">std::string salt16</div><div class="ttdoc">соль: 16 hex-цифр = 64 бита</div><div class="ttdef"><b>Definition</b> authenticator.h:32</div></div>
+<div class="ttc" id="aclassAuthenticator_html_a8539f053023cca3a3e77bf2740210bc8"><div class="ttname"><a href="classAuthenticator.html#a8539f053023cca3a3e77bf2740210bc8">Authenticator::password</a></div><div class="ttdeci">std::string password</div><div class="ttdoc">пароль клиента (секрет)</div><div class="ttdef"><b>Definition</b> authenticator.h:30</div></div>
+<div class="ttc" id="aclassAuthenticator_html_ab31b9ec1a8c276950e7e773bab062867"><div class="ttname"><a href="classAuthenticator.html#ab31b9ec1a8c276950e7e773bab062867">Authenticator::computeHash</a></div><div class="ttdeci">std::string computeHash(const std::string &amp;salt) const</div><div class="ttdoc">Вычислить HASH = SHA256(salt || PASSWORD) в hex верхнего регистра</div><div class="ttdef"><b>Definition</b> authenticator.cpp:59</div></div>
+<div class="ttc" id="aclassAuthenticator_html_abf0bd433eacfb6824d4265bebdcf6190"><div class="ttname"><a href="classAuthenticator.html#abf0bd433eacfb6824d4265bebdcf6190">Authenticator::loadCredentials</a></div><div class="ttdeci">void loadCredentials()</div><div class="ttdoc">Читать LOGIN:PASSWORD из файла (первая непустая строка)</div><div class="ttdef"><b>Definition</b> authenticator.cpp:19</div></div>
+<div class="ttc" id="aclassAuthenticator_html_aeb0de37f54c3fad7f3c5b5a6a3b09d91"><div class="ttname"><a href="classAuthenticator.html#aeb0de37f54c3fad7f3c5b5a6a3b09d91">Authenticator::generateSalt</a></div><div class="ttdeci">std::string generateSalt()</div><div class="ttdoc">Сформировать случайную соль SALT (64 бита) как 16 hex-цифр</div><div class="ttdef"><b>Definition</b> authenticator.cpp:46</div></div>
+<div class="ttc" id="aclassAuthenticator_html_afa57d5b21c137f9cc39d60f4db3aba9c"><div class="ttname"><a href="classAuthenticator.html#afa57d5b21c137f9cc39d60f4db3aba9c">Authenticator::formMessage</a></div><div class="ttdeci">std::string formMessage()</div><div class="ttdoc">Собрать MSG = LOGIN || SALT16 || HASH (без терминатора)</div><div class="ttdef"><b>Definition</b> authenticator.cpp:70</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="authenticator_8h.html">authenticator.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

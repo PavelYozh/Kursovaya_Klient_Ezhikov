@@ -1,0 +1,31 @@
+\doxysection{authenticator.\+h}
+\hypertarget{authenticator_8h_source}{}\label{authenticator_8h_source}\mbox{\hyperlink{authenticator_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuthenticator}{Authenticator}}\ \{}
+\DoxyCodeLine{00028\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00029\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_a114763003dd461fdfa36d70982091914}{login}};\ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_a8539f053023cca3a3e77bf2740210bc8}{password}};\ \ }
+\DoxyCodeLine{00031\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_a0b209198faa6249f8674e61592e0deda}{authFile}};\ \ }
+\DoxyCodeLine{00032\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_a83898489df8b3df350778600108eaff3}{salt16}};\ \ \ \ }
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classAuthenticator}{Authenticator}}(\textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classAuthenticator_a0b209198faa6249f8674e61592e0deda}{authFile}});}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAuthenticator_abf0bd433eacfb6824d4265bebdcf6190}{loadCredentials}}();}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00053\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_aeb0de37f54c3fad7f3c5b5a6a3b09d91}{generateSalt}}();}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00060\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_ab31b9ec1a8c276950e7e773bab062867}{computeHash}}(\textcolor{keyword}{const}\ std::string\&\ salt)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00068\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_afa57d5b21c137f9cc39d60f4db3aba9c}{formMessage}}();}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classAuthenticator_a4f120de2a622ef93266ea7c42fa07722}{getLogin}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAuthenticator_a114763003dd461fdfa36d70982091914}{login}};\ \}}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classAuthenticator_a325cbd0530b3c3997f8a24d4f411c697}{getSalt}}()\textcolor{keyword}{\ \ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAuthenticator_a83898489df8b3df350778600108eaff3}{salt16}};\ \}}
+\DoxyCodeLine{00075\ \};}
+
+\end{DoxyCode}

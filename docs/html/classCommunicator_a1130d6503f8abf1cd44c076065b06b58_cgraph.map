@@ -1,0 +1,5 @@
+<map id="Communicator::drainLineEnd" name="Communicator::drainLineEnd">
+<area shape="rect" id="Node000001" title="Неблокирующий дренаж терминатора строки (\r )" alt="" coords="5,5,216,31"/>
+<area shape="rect" id="Node000002" href="$classCommunicator.html#a73043e086708d8fbf82fd2197adc02fb" title="Гарантированный приём size байт" alt="" coords="264,5,435,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,15,250,15,250,21,216,21"/>
+</map>
